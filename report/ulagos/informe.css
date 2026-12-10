@@ -1,0 +1,39 @@
+@font-face{font-family:Roboto;src:url(Roboto-Regular.ttf)}
+@font-face{font-family:Roboto;src:url(Roboto-Bold.ttf);font-weight:bold}
+@font-face{font-family:Roboto;src:url(Roboto-Italic.ttf);font-style:italic}
+@page{size:letter;margin:32mm 20mm 30mm;
+ @top-center{content:"Ingeniería Civil en Informática";font:11pt Roboto;width:100%;text-align:right;vertical-align:bottom;border-bottom:.5pt solid black;padding-bottom:1mm;margin-bottom:8mm}
+ @bottom-left{content:"Electivo Profesional: Deep Learning";width:44%;text-align:left}
+ @bottom-center{content:counter(page);width:12%;text-align:center}
+ @bottom-right{content:"Universidad de Los Lagos";width:44%;text-align:right}
+ @bottom-left{font:10pt Roboto;border-top:.5pt solid black;vertical-align:top;margin-top:8mm;padding-top:1mm}
+ @bottom-center{font:10pt Roboto;color:black;border-top:.5pt solid black;vertical-align:top;margin-top:8mm;padding-top:1mm}
+ @bottom-right{font:10pt Roboto;border-top:.5pt solid black;vertical-align:top;margin-top:8mm;padding-top:1mm}
+}
+@page portada{margin:0;@top-center{content:none}@bottom-left{content:none}@bottom-center{content:none}@bottom-right{content:none}}
+@page indice{counter-reset:page 0;counter-increment:page 0;@bottom-center{content:"i"}}
+body{font:12pt/1.25 Roboto,Arial,sans-serif;color:black}
+.cover{page:portada;position:relative;display:block;height:279.4mm;width:215.9mm;background:url(portada.png) center/100% 100%;color:white;text-align:center;print-color-adjust:exact}
+.cover h1,.cover .subtitle,.cover .institution,.cover .authors,.cover .date{position:absolute;left:9%;width:82%;margin:0;color:white}
+.cover h1{top:28%;font:bold 23pt/1.08 Roboto;text-transform:uppercase}
+.cover .subtitle{top:40%;font:italic 13pt/1.17 Roboto;text-transform:uppercase;max-width:none}
+.cover .institution{top:51%;font-size:14pt;line-height:1.32;text-transform:uppercase}
+.cover .authors{top:65%;font-size:13pt;line-height:1.3}
+.cover .date{top:80%;font-size:13pt}
+.toc{page:indice;break-after:page;padding-top:12mm}
+.toc a{display:flex;align-items:baseline;gap:1.5mm;color:black;text-decoration:none;margin:2.3mm 0}
+.toc a i{flex:1;border-bottom:1px dotted #888}
+h2,h3{color:black;border:0;break-after:avoid}
+h2{font-size:16pt;margin:8mm 0 3mm;padding:0}
+h3{font-size:13pt;margin:5mm 0 2mm}
+p{margin:2mm 0;text-align:justify;text-indent:6mm;orphans:2;widows:2}
+.cover p{text-indent:0;text-align:center}
+.callout,.warning{background:none;color:black;border:0;padding:0;text-align:justify;text-indent:6mm;margin:2mm 0}
+table{font-size:9pt;line-height:1.22;margin:3mm 0 5mm;border-collapse:collapse}
+th,td{border:.55pt solid black;padding:1.4mm 1.5mm}
+th,tr:nth-child(even) td{background:white;color:black}
+th{font-weight:bold}.small{color:black}
+.question-table{font-size:8.5pt}.question-table thead{display:table-header-group}
+code{overflow-wrap:anywhere}
+.chart{display:block;max-height:96mm;margin:3mm auto}
+.avoid p{text-indent:0}

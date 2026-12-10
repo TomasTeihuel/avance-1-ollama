@@ -1,0 +1,316 @@
+{
+  "analyzed_at": "2026-12-10T00:04:13.684Z",
+  "expected_runs": 120,
+  "successful_runs": 120,
+  "failed_runs": 0,
+  "summary": [
+    {
+      "model": "qwen2.5:1.5b",
+      "family": "Qwen 2.5",
+      "developer": "Alibaba Cloud / Qwen Team",
+      "parameters_billion": 1.54,
+      "quantization": "Q4_K_M",
+      "license": "Apache-2.0",
+      "runs": 40,
+      "exact_match_answerable": 0.5313,
+      "answer_f1": 0.7011,
+      "document_support": 0.9562,
+      "abstention_accuracy": 0,
+      "strict_abstention_accuracy": 0,
+      "false_abstention_rate": 0,
+      "repeat_agreement": 0.9,
+      "median_wall_ms": 108.27,
+      "median_inference_ms": 85.62,
+      "median_load_ms": 5.99,
+      "cold_load_ms": 32362.84,
+      "median_tokens_per_second": 169.9,
+      "peak_gpu_memory_mib": 2094,
+      "peak_gpu_power_w": 0,
+      "errors": 0,
+      "license_score": 1
+    },
+    {
+      "model": "llama3.2:3b",
+      "family": "Llama 3.2",
+      "developer": "Meta",
+      "parameters_billion": 3.21,
+      "quantization": "Q4_K_M",
+      "license": "Llama 3.2 Community License",
+      "runs": 40,
+      "exact_match_answerable": 0.5,
+      "answer_f1": 0.7262,
+      "document_support": 0.9458,
+      "abstention_accuracy": 0.5,
+      "strict_abstention_accuracy": 0.25,
+      "false_abstention_rate": 0,
+      "repeat_agreement": 1,
+      "median_wall_ms": 160.11,
+      "median_inference_ms": 119.79,
+      "median_load_ms": 6.5,
+      "cold_load_ms": 27947.04,
+      "median_tokens_per_second": 103.33,
+      "peak_gpu_memory_mib": 4606,
+      "peak_gpu_power_w": 0,
+      "errors": 0,
+      "license_score": 0.7
+    },
+    {
+      "model": "gemma3:4b-it-q4_K_M",
+      "family": "Gemma 3",
+      "developer": "Google",
+      "parameters_billion": 3.88,
+      "quantization": "Q4_K_M",
+      "license": "Gemma Terms of Use",
+      "runs": 40,
+      "exact_match_answerable": 0.625,
+      "answer_f1": 0.8455,
+      "document_support": 1,
+      "abstention_accuracy": 0,
+      "strict_abstention_accuracy": 0,
+      "false_abstention_rate": 0,
+      "repeat_agreement": 1,
+      "median_wall_ms": 203.04,
+      "median_inference_ms": 160.25,
+      "median_load_ms": 6.64,
+      "cold_load_ms": 29754.91,
+      "median_tokens_per_second": 82.72,
+      "peak_gpu_memory_mib": 7859,
+      "peak_gpu_power_w": 0,
+      "errors": 0,
+      "license_score": 0.6
+    }
+  ],
+  "decision_weights": {
+    "answer_f1": 0.35,
+    "document_support": 0.2,
+    "abstention_accuracy": 0.15,
+    "latency": 0.15,
+    "gpu_memory": 0.1,
+    "license": 0.05
+  },
+  "decision": [
+    {
+      "rank": 1,
+      "model": "gemma3:4b-it-q4_K_M",
+      "score_answer_f1": 1,
+      "score_document_support": 1,
+      "score_abstention_accuracy": 0,
+      "score_latency": 0,
+      "score_gpu_memory": 0,
+      "score_license": 0.6,
+      "weighted_score": 0.58
+    },
+    {
+      "rank": 2,
+      "model": "llama3.2:3b",
+      "score_answer_f1": 0.1738,
+      "score_document_support": 0,
+      "score_abstention_accuracy": 1,
+      "score_latency": 0.5421,
+      "score_gpu_memory": 0.5643,
+      "score_license": 0.7,
+      "weighted_score": 0.3836
+    },
+    {
+      "rank": 3,
+      "model": "qwen2.5:1.5b",
+      "score_answer_f1": 0,
+      "score_document_support": 0.1919,
+      "score_abstention_accuracy": 0,
+      "score_latency": 1,
+      "score_gpu_memory": 1,
+      "score_license": 1,
+      "weighted_score": 0.3384
+    }
+  ],
+  "selected_model": "gemma3:4b-it-q4_K_M",
+  "representative_cases": [
+    {
+      "case_number": 1,
+      "question_id": "DEV-20",
+      "question": "What is class contains the the least difficult problems in NP?",
+      "document_id": "DOC-020",
+      "answerable": false,
+      "reference_answers": [],
+      "spread": 1,
+      "model_responses": [
+        {
+          "model": "qwen2.5:1.5b",
+          "response": "The class that contains the least difficult problems in NP is NP-complete problems.",
+          "mean_f1": 0,
+          "mean_support": 0.8571,
+          "repetitions_identical": true
+        },
+        {
+          "model": "llama3.2:3b",
+          "response": "NO HAY EVIDENCIA SUFICIENTE.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "gemma3:4b-it-q4_K_M",
+          "response": "The class that contains the most difficult problems in NP is NP-complete.",
+          "mean_f1": 0,
+          "mean_support": 1,
+          "repetitions_identical": true
+        }
+      ]
+    },
+    {
+      "case_number": 2,
+      "question_id": "DEV-01",
+      "question": "What is the name of a uniflow engine that takes in steam in hot areas and exhausts it in cold?",
+      "document_id": "DOC-001",
+      "answerable": true,
+      "reference_answers": [
+        "Quasiturbine",
+        "Quasiturbine",
+        "Quasiturbine"
+      ],
+      "spread": 0.8889,
+      "model_responses": [
+        {
+          "model": "qwen2.5:1.5b",
+          "response": "The Quasiturbine is a uniflow rotary steam engine where steam intakes in hot areas, while exhausting in cold areas.",
+          "mean_f1": 0.1111,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "llama3.2:3b",
+          "response": "Quasiturbine.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "gemma3:4b-it-q4_K_M",
+          "response": "The Quasiturbine.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        }
+      ]
+    },
+    {
+      "case_number": 3,
+      "question_id": "DEV-18",
+      "question": "Who had the idea of a natural state for objects at rest?",
+      "document_id": "DOC-018",
+      "answerable": true,
+      "reference_answers": [
+        "Galileo",
+        "Aristotle's",
+        "Aristotle",
+        "Aristotle",
+        "Aristotle's"
+      ],
+      "spread": 0.8182,
+      "model_responses": [
+        {
+          "model": "qwen2.5:1.5b",
+          "response": "Aristotle had the idea of a natural state for objects at rest.",
+          "mean_f1": 0.1818,
+          "mean_support": 0.8333,
+          "repetitions_identical": true
+        },
+        {
+          "model": "llama3.2:3b",
+          "response": "Aristotle.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "gemma3:4b-it-q4_K_M",
+          "response": "Aristotle.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        }
+      ]
+    },
+    {
+      "case_number": 4,
+      "question_id": "DEV-19",
+      "question": "What are the secretions commonly called?",
+      "document_id": "DOC-019",
+      "answerable": true,
+      "reference_answers": [
+        "ink",
+        "ink",
+        "ink"
+      ],
+      "spread": 0.6667,
+      "model_responses": [
+        {
+          "model": "qwen2.5:1.5b",
+          "response": "Ink",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "llama3.2:3b",
+          "response": "The secretions are commonly called \"ink\".",
+          "mean_f1": 0.3333,
+          "mean_support": 0.5,
+          "repetitions_identical": true
+        },
+        {
+          "model": "gemma3:4b-it-q4_K_M",
+          "response": "ink",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        }
+      ]
+    },
+    {
+      "case_number": 5,
+      "question_id": "DEV-17",
+      "question": "When did Carl Wilhelm Scheele discover oxygen?",
+      "document_id": "DOC-017",
+      "answerable": true,
+      "reference_answers": [
+        "1773",
+        "1773",
+        "1773",
+        "1773",
+        "1773 or earlier"
+      ],
+      "spread": 0.5,
+      "model_responses": [
+        {
+          "model": "qwen2.5:1.5b",
+          "response": "1773 or earlier",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "llama3.2:3b",
+          "response": "Carl Wilhelm Scheele discovered oxygen in 1773 or earlier.",
+          "mean_f1": 0.5,
+          "mean_support": 1,
+          "repetitions_identical": true
+        },
+        {
+          "model": "gemma3:4b-it-q4_K_M",
+          "response": "1773 or earlier.",
+          "mean_f1": 1,
+          "mean_support": 1,
+          "repetitions_identical": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "El subconjunto es pequeno y proviene de un benchmark publico que podria haber estado presente en datos de preentrenamiento.",
+    "F1 y Exact Match penalizan parafrasis correctas; el soporte documental lexico es una aproximacion automatica, no una evaluacion humana.",
+    "Las mediciones de GPU se obtienen por muestreo de nvidia-smi y pueden no capturar picos muy breves.",
+    "La comparacion se limita a una configuracion cuantizada por modelo y a preguntas en ingles.",
+    "La seleccion es valida para este hardware, corpus, prompt y ponderaciones; no generaliza automaticamente a otros escenarios."
+  ]
+}

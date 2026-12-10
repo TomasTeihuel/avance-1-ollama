@@ -1,0 +1,582 @@
+[
+  {
+    "question_id": "DEV-01",
+    "split": "development",
+    "document_id": "DOC-001",
+    "question": "What is the name of a uniflow engine that takes in steam in hot areas and exhausts it in cold?",
+    "answerable": true,
+    "reference_answers": [
+      "Quasiturbine",
+      "Quasiturbine",
+      "Quasiturbine"
+    ],
+    "evidence_text": "Quasiturbine",
+    "absence_justification": "",
+    "source_question_id": "57114aceb654c5140001fc47"
+  },
+  {
+    "question_id": "DEV-02",
+    "split": "development",
+    "document_id": "DOC-002",
+    "question": "Why did the European nations and Japan separated themselves from United States during the crisis?",
+    "answerable": true,
+    "reference_answers": [
+      "to avoid being targeted by the boycott",
+      "to avoid being targeted by the boycott",
+      "to avoid being targeted by the boycott",
+      "to avoid being targeted by the boycott",
+      "to avoid being targeted by the boycott"
+    ],
+    "evidence_text": "to avoid being targeted by the boycott",
+    "absence_justification": "",
+    "source_question_id": "5725b5a689a1e219009abd28"
+  },
+  {
+    "question_id": "DEV-03",
+    "split": "development",
+    "document_id": "DOC-003",
+    "question": "What was the goal of Braddock's expedition?",
+    "answerable": true,
+    "reference_answers": [
+      "dislodge the French",
+      "dislodge the French",
+      "dislodge the French",
+      "dislodge the French"
+    ],
+    "evidence_text": "dislodge the French",
+    "absence_justification": "",
+    "source_question_id": "5733f410d058e614000b6663"
+  },
+  {
+    "question_id": "DEV-04",
+    "split": "development",
+    "document_id": "DOC-004",
+    "question": "In what types of organisms did the adaptive immune system first evolve?",
+    "answerable": true,
+    "reference_answers": [
+      "vertebrates",
+      "vertebrates",
+      "early vertebrates"
+    ],
+    "evidence_text": "vertebrates",
+    "absence_justification": "",
+    "source_question_id": "5729f12e3f37b319004785e1"
+  },
+  {
+    "question_id": "DEV-05",
+    "split": "development",
+    "document_id": "DOC-005",
+    "question": "Of what form are Sophie Germain tests?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5a8930573b2508001a72a502"
+  },
+  {
+    "question_id": "DEV-06",
+    "split": "development",
+    "document_id": "DOC-006",
+    "question": "Phagocytes can be called to a specific location by what?",
+    "answerable": true,
+    "reference_answers": [
+      "cytokines",
+      "cytokines",
+      "cytokines"
+    ],
+    "evidence_text": "cytokines",
+    "absence_justification": "",
+    "source_question_id": "572905ce1d04691400778f84"
+  },
+  {
+    "question_id": "DEV-07",
+    "split": "development",
+    "document_id": "DOC-007",
+    "question": "In which year did a toxic waste spill from a European ship prompt the Commission to look into legislation against waste?",
+    "answerable": true,
+    "reference_answers": [
+      "2006",
+      "2006",
+      "2006"
+    ],
+    "evidence_text": "2006",
+    "absence_justification": "",
+    "source_question_id": "5726c19add62a815002e8f8a"
+  },
+  {
+    "question_id": "DEV-08",
+    "split": "development",
+    "document_id": "DOC-008",
+    "question": "Which Senator was a strong advocate for the Pico Act?",
+    "answerable": true,
+    "reference_answers": [
+      "Milton Latham",
+      "Milton Latham",
+      "Milton Latham"
+    ],
+    "evidence_text": "Milton Latham",
+    "absence_justification": "",
+    "source_question_id": "5705f09e75f01819005e77a8"
+  },
+  {
+    "question_id": "DEV-09",
+    "split": "development",
+    "document_id": "DOC-009",
+    "question": "What conviction did many Poles have regarding how the Varsovians thought of themselves?",
+    "answerable": true,
+    "reference_answers": [
+      "as better",
+      "thought of themselves as better",
+      "better"
+    ],
+    "evidence_text": "as better",
+    "absence_justification": "",
+    "source_question_id": "57337f6ad058e614000b5bce"
+  },
+  {
+    "question_id": "DEV-10",
+    "split": "development",
+    "document_id": "DOC-010",
+    "question": "Who had no real military power after the Yuan?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5ad408ed604f3c001a3fff12"
+  },
+  {
+    "question_id": "DEV-11",
+    "split": "development",
+    "document_id": "DOC-011",
+    "question": "Where did support from governmental and religious groups come from?",
+    "answerable": true,
+    "reference_answers": [
+      "Pakistan",
+      "Pakistan",
+      "Pakistan"
+    ],
+    "evidence_text": "Pakistan",
+    "absence_justification": "",
+    "source_question_id": "57302a3aa23a5019007fced0"
+  },
+  {
+    "question_id": "DEV-12",
+    "split": "development",
+    "document_id": "DOC-012",
+    "question": "What type of valve is used by recent safety valves?",
+    "answerable": true,
+    "reference_answers": [
+      "adjustable spring-loaded",
+      "adjustable spring-loaded",
+      "adjustable spring-loaded valve"
+    ],
+    "evidence_text": "adjustable spring-loaded",
+    "absence_justification": "",
+    "source_question_id": "5711623e50c2381900b54abb"
+  },
+  {
+    "question_id": "DEV-13",
+    "split": "development",
+    "document_id": "DOC-013",
+    "question": "What is the process of constructing a building or infrastructure?",
+    "answerable": true,
+    "reference_answers": [
+      "Construction",
+      "Construction",
+      "Construction"
+    ],
+    "evidence_text": "Construction",
+    "absence_justification": "",
+    "source_question_id": "57273a465951b619008f86ff"
+  },
+  {
+    "question_id": "DEV-14",
+    "split": "development",
+    "document_id": "DOC-014",
+    "question": "Southern California is second to which island in terms of famous serf breaks?",
+    "answerable": true,
+    "reference_answers": [
+      "Oahu",
+      "Oahu",
+      "Oahu"
+    ],
+    "evidence_text": "Oahu",
+    "absence_justification": "",
+    "source_question_id": "5705ec1675f01819005e7771"
+  },
+  {
+    "question_id": "DEV-15",
+    "split": "development",
+    "document_id": "DOC-015",
+    "question": "What policy did Stalin implement shortly after Lenin's birth?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5ad039ec77cf76001a686e68"
+  },
+  {
+    "question_id": "DEV-16",
+    "split": "development",
+    "document_id": "DOC-016",
+    "question": "Where was Friedrich Ratzel born?",
+    "answerable": true,
+    "reference_answers": [
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany",
+      "Germany"
+    ],
+    "evidence_text": "Germany",
+    "absence_justification": "",
+    "source_question_id": "573088da069b53140083216b"
+  },
+  {
+    "question_id": "DEV-17",
+    "split": "development",
+    "document_id": "DOC-017",
+    "question": "When did Carl Wilhelm Scheele discover oxygen?",
+    "answerable": true,
+    "reference_answers": [
+      "1773",
+      "1773",
+      "1773",
+      "1773",
+      "1773 or earlier"
+    ],
+    "evidence_text": "1773",
+    "absence_justification": "",
+    "source_question_id": "571c8539dd7acb1400e4c0e2"
+  },
+  {
+    "question_id": "DEV-18",
+    "split": "development",
+    "document_id": "DOC-018",
+    "question": "Who had the idea of a natural state for objects at rest?",
+    "answerable": true,
+    "reference_answers": [
+      "Galileo",
+      "Aristotle's",
+      "Aristotle",
+      "Aristotle",
+      "Aristotle's"
+    ],
+    "evidence_text": "Galileo",
+    "absence_justification": "",
+    "source_question_id": "573776eec3c5551400e51eeb"
+  },
+  {
+    "question_id": "DEV-19",
+    "split": "development",
+    "document_id": "DOC-019",
+    "question": "What are the secretions commonly called?",
+    "answerable": true,
+    "reference_answers": [
+      "ink",
+      "ink",
+      "ink"
+    ],
+    "evidence_text": "ink",
+    "absence_justification": "",
+    "source_question_id": "572686fc708984140094c8e7"
+  },
+  {
+    "question_id": "DEV-20",
+    "split": "development",
+    "document_id": "DOC-020",
+    "question": "What is class contains the the least difficult problems in NP?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5ad566375b96ef001a10add0"
+  },
+  {
+    "question_id": "TEST-01",
+    "split": "test",
+    "document_id": "DOC-021",
+    "question": "How much Saharan dust falls over the Amazon basin each year?",
+    "answerable": true,
+    "reference_answers": [
+      "27.7 million tons",
+      "27.7 million tons",
+      "27.7 million tons"
+    ],
+    "evidence_text": "27.7 million tons",
+    "absence_justification": "",
+    "source_question_id": "5728455bff5b5019007da07a"
+  },
+  {
+    "question_id": "TEST-02",
+    "split": "test",
+    "document_id": "DOC-022",
+    "question": "What is the bend of Rhine in Basel called?",
+    "answerable": true,
+    "reference_answers": [
+      "Rhine knee",
+      "Rhine knee",
+      "Rhine knee"
+    ],
+    "evidence_text": "Rhine knee",
+    "absence_justification": "",
+    "source_question_id": "572f60f4947a6a140053c8eb"
+  },
+  {
+    "question_id": "TEST-03",
+    "split": "test",
+    "document_id": "DOC-023",
+    "question": "When did the Yuan people suffer a series of natural disasters?",
+    "answerable": true,
+    "reference_answers": [
+      "From the late 1340s onwards",
+      "1340s onwards",
+      "the late 1340s"
+    ],
+    "evidence_text": "From the late 1340s onwards",
+    "absence_justification": "",
+    "source_question_id": "57287338ff5b5019007da232"
+  },
+  {
+    "question_id": "TEST-04",
+    "split": "test",
+    "document_id": "DOC-024",
+    "question": "What is the population of the second largest city in California?",
+    "answerable": true,
+    "reference_answers": [
+      "1.3 million",
+      "1.3 million",
+      "San Diego"
+    ],
+    "evidence_text": "1.3 million",
+    "absence_justification": "",
+    "source_question_id": "570607f575f01819005e78b5"
+  },
+  {
+    "question_id": "TEST-05",
+    "split": "test",
+    "document_id": "DOC-025",
+    "question": "What cannot be solved by mechanical application of mathematical steps?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5ad5316b5b96ef001a10ab75"
+  },
+  {
+    "question_id": "TEST-06",
+    "split": "test",
+    "document_id": "DOC-026",
+    "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+    "answerable": true,
+    "reference_answers": [
+      "random access machines",
+      "random access machines",
+      "random access machines"
+    ],
+    "evidence_text": "random access machines",
+    "absence_justification": "",
+    "source_question_id": "56e1b169cd28a01900c67a72"
+  },
+  {
+    "question_id": "TEST-07",
+    "split": "test",
+    "document_id": "DOC-027",
+    "question": "Which rail line operates in Melbourne?",
+    "answerable": true,
+    "reference_answers": [
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne"
+    ],
+    "evidence_text": "Metro Trains Melbourne",
+    "absence_justification": "",
+    "source_question_id": "570d4030fed7b91900d45da0"
+  },
+  {
+    "question_id": "TEST-08",
+    "split": "test",
+    "document_id": "DOC-028",
+    "question": "How is the process of allocating seats repeated until all available seats have been determined?",
+    "answerable": true,
+    "reference_answers": [
+      "iteratively",
+      "iteratively",
+      "iteratively"
+    ],
+    "evidence_text": "iteratively",
+    "absence_justification": "",
+    "source_question_id": "572fda6fb2c2fd140056850f"
+  },
+  {
+    "question_id": "TEST-09",
+    "split": "test",
+    "document_id": "DOC-029",
+    "question": "What is typically used to broadly define complexity measures?",
+    "answerable": true,
+    "reference_answers": [
+      "Blum complexity axioms",
+      "the Blum complexity axioms",
+      "the Blum complexity axioms"
+    ],
+    "evidence_text": "Blum complexity axioms",
+    "absence_justification": "",
+    "source_question_id": "56e1b754cd28a01900c67abe"
+  },
+  {
+    "question_id": "TEST-10",
+    "split": "test",
+    "document_id": "DOC-030",
+    "question": "Increased rainfall and decreased temperatures may make what unsustainable?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5a0c93b9f5590b0018dab472"
+  },
+  {
+    "question_id": "TEST-11",
+    "split": "test",
+    "document_id": "DOC-031",
+    "question": "What compiles and reports on data about the size of design and construction companies?",
+    "answerable": true,
+    "reference_answers": [
+      "ENR",
+      "Engineering News-Record (ENR)",
+      "Engineering News-Record (ENR)"
+    ],
+    "evidence_text": "ENR",
+    "absence_justification": "",
+    "source_question_id": "57273e50dd62a815002e9a03"
+  },
+  {
+    "question_id": "TEST-12",
+    "split": "test",
+    "document_id": "DOC-032",
+    "question": "What does the Beroe eat?",
+    "answerable": true,
+    "reference_answers": [
+      "other ctenophores",
+      "ctenophores",
+      "other ctenophores"
+    ],
+    "evidence_text": "other ctenophores",
+    "absence_justification": "",
+    "source_question_id": "5725c69738643c19005accb9"
+  },
+  {
+    "question_id": "TEST-13",
+    "split": "test",
+    "document_id": "DOC-033",
+    "question": "Who operated the vBSN network",
+    "answerable": true,
+    "reference_answers": [
+      "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF",
+      "MCI Telecommunications",
+      "National Science Foundation"
+    ],
+    "evidence_text": "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF",
+    "absence_justification": "",
+    "source_question_id": "572648d1708984140094c15f"
+  },
+  {
+    "question_id": "TEST-14",
+    "split": "test",
+    "document_id": "DOC-034",
+    "question": "What cultures were part of Kublai's administration?",
+    "answerable": true,
+    "reference_answers": [
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists",
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists.",
+      "the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists"
+    ],
+    "evidence_text": "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists",
+    "absence_justification": "",
+    "source_question_id": "57287d4a2ca10214002da3e4"
+  },
+  {
+    "question_id": "TEST-15",
+    "split": "test",
+    "document_id": "DOC-035",
+    "question": "When is short-term active memory acquired?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5ad4d8845b96ef001a10a344"
+  },
+  {
+    "question_id": "TEST-16",
+    "split": "test",
+    "document_id": "DOC-036",
+    "question": "Who led a Mongol attack on the Song dynasty?",
+    "answerable": true,
+    "reference_answers": [
+      "Möngke Khan",
+      "Möngke Khan",
+      "Möngke Khan"
+    ],
+    "evidence_text": "Möngke Khan",
+    "absence_justification": "",
+    "source_question_id": "572867212ca10214002da2f2"
+  },
+  {
+    "question_id": "TEST-17",
+    "split": "test",
+    "document_id": "DOC-037",
+    "question": "Debates about civil disobedience include or exclude what major practice?",
+    "answerable": true,
+    "reference_answers": [
+      "violence",
+      "non-violent",
+      "appeal to constitutional defects",
+      "violence",
+      "civil disobedience"
+    ],
+    "evidence_text": "violence",
+    "absence_justification": "",
+    "source_question_id": "57281c594b864d19001644a6"
+  },
+  {
+    "question_id": "TEST-18",
+    "split": "test",
+    "document_id": "DOC-038",
+    "question": "What sort of motion did Watt's steam engine continuously produce?",
+    "answerable": true,
+    "reference_answers": [
+      "rotary",
+      "rotary",
+      "rotary motion",
+      "continuous rotary motion"
+    ],
+    "evidence_text": "rotary",
+    "absence_justification": "",
+    "source_question_id": "57113be3a58dae1900cd6d29"
+  },
+  {
+    "question_id": "TEST-19",
+    "split": "test",
+    "document_id": "DOC-039",
+    "question": "What does the Fogg Museum of Art cover?",
+    "answerable": true,
+    "reference_answers": [
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present"
+    ],
+    "evidence_text": "Western art from the Middle Ages to the present",
+    "absence_justification": "",
+    "source_question_id": "5727d88b4b864d1900163e5f"
+  },
+  {
+    "question_id": "TEST-20",
+    "split": "test",
+    "document_id": "DOC-040",
+    "question": "Until 1987, what stance did the Muslim Brotherhood in Iraq take towards Israel?",
+    "answerable": false,
+    "reference_answers": [],
+    "evidence_text": "",
+    "absence_justification": "SQuAD 2.0 marca la pregunta como is_impossible=true y no entrega respuestas de referencia para este contexto.",
+    "source_question_id": "5acfecc577cf76001a686510"
+  }
+]

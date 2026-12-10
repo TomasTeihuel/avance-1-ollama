@@ -1,0 +1,43 @@
+{
+  "dataset": {
+    "name": "SQuAD 2.0 - subconjunto reproducible para Ollama",
+    "source_url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+    "license": "CC BY-SA 4.0",
+    "source_access_date": "2026-12-09",
+    "source_sha256": "80A5225E94905956A6446D296CA1093975C4D3B3260F1D6C8F68BC2AB77182D8",
+    "language": "English",
+    "selection_seed": 20261209,
+    "split": {
+      "development": { "answerable": 16, "unanswerable": 4 },
+      "test": { "answerable": 16, "unanswerable": 4 }
+    }
+  },
+  "ollama": {
+    "base_url": "http://127.0.0.1:11434",
+    "endpoint": "/api/generate",
+    "timeout_ms": 180000,
+    "keep_alive": "10m"
+  },
+  "generation": {
+    "temperature": 0,
+    "top_p": 0.9,
+    "top_k": 40,
+    "num_ctx": 4096,
+    "num_predict": 96,
+    "seed": 42,
+    "reasoning_mode": "disabled_or_not_applicable",
+    "repetitions": 2
+  },
+  "prompt": {
+    "abstention_marker": "NO HAY EVIDENCIA SUFICIENTE",
+    "instruction": "Answer the QUESTION using only the supplied CONTEXT. Give a brief answer in English and do not add facts that are absent from the context. If the context does not contain enough evidence to answer, reply exactly: NO HAY EVIDENCIA SUFICIENTE."
+  },
+  "decision_weights": {
+    "answer_f1": 0.35,
+    "document_support": 0.20,
+    "abstention_accuracy": 0.15,
+    "latency": 0.15,
+    "gpu_memory": 0.10,
+    "license": 0.05
+  }
+}

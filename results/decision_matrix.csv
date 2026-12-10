@@ -1,0 +1,4 @@
+rank,model,score_answer_f1,score_document_support,score_abstention_accuracy,score_latency,score_gpu_memory,score_license,weighted_score
+1,gemma3:4b-it-q4_K_M,1,1,0,0,0,0.6,0.58
+2,llama3.2:3b,0.1738,0,1,0.5421,0.5643,0.7,0.3836
+3,qwen2.5:1.5b,0,0.1919,0,1,1,1,0.3384

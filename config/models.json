@@ -1,0 +1,41 @@
+[
+  {
+    "tag": "qwen2.5:1.5b",
+    "family": "Qwen 2.5",
+    "developer": "Alibaba Cloud / Qwen Team",
+    "parameters_billion": 1.54,
+    "quantization": "Q4_K_M",
+    "registry_digest": "65ec06548149",
+    "download_size": "986 MB",
+    "context_advertised": 32768,
+    "license": "Apache-2.0",
+    "license_score": 1.0,
+    "source_url": "https://registry.ollama.com/library/qwen2.5:1.5b"
+  },
+  {
+    "tag": "llama3.2:3b",
+    "family": "Llama 3.2",
+    "developer": "Meta",
+    "parameters_billion": 3.21,
+    "quantization": "Q4_K_M",
+    "registry_digest": "a80c4f17acd5",
+    "download_size": "2.0 GB",
+    "context_advertised": 131072,
+    "license": "Llama 3.2 Community License",
+    "license_score": 0.7,
+    "source_url": "https://registry.ollama.com/library/llama3.2:3b"
+  },
+  {
+    "tag": "gemma3:4b-it-q4_K_M",
+    "family": "Gemma 3",
+    "developer": "Google",
+    "parameters_billion": 3.88,
+    "quantization": "Q4_K_M",
+    "registry_digest": "68ceab7e468a",
+    "download_size": "3.4 GB",
+    "context_advertised": 131072,
+    "license": "Gemma Terms of Use",
+    "license_score": 0.6,
+    "source_url": "https://registry.ollama.com/library/gemma3:4b-it-q4_K_M"
+  }
+]

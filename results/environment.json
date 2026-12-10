@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-09T23:59:40.357Z",
+  "operating_system": "Windows_NT 10.0.26300 x64",
+  "hostname": "TORRE_STERNAL",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400",
+  "cpu_logical_cores": 12,
+  "total_memory_gib": 31.8,
+  "free_memory_gib_at_check": 19.6,
+  "gpu": {
+    "memory_mib": 805,
+    "utilization_pct": 6,
+    "power_w": null,
+    "temperature_c": 39
+  },
+  "ollama_executable": "C:\\Users\\stern\\AppData\\Local\\Programs\\Ollama\\ollama.exe",
+  "ollama_version": {
+    "ok": true,
+    "stdout": "ollama version is 0.40.21",
+    "stderr": ""
+  },
+  "ollama_api": {
+    "ok": true,
+    "status": 200,
+    "body": {
+      "version": "0.40.21"
+    }
+  },
+  "installed_models": {
+    "ok": true,
+    "stdout": "NAME                   ID              SIZE      MODIFIED      \ngemma3:4b-it-q4_K_M    68ceab7e468a    3.4 GB    5 minutes ago    \nllama3.2:3b            a80c4f17acd5    2.0 GB    6 minutes ago    \nqwen2.5:1.5b           65ec06548149    986 MB    6 minutes ago",
+    "stderr": ""
+  },
+  "required_models": [
+    {
+      "tag": "qwen2.5:1.5b",
+      "installed": true
+    },
+    {
+      "tag": "llama3.2:3b",
+      "installed": true
+    },
+    {
+      "tag": "gemma3:4b-it-q4_K_M",
+      "installed": true
+    }
+  ]
+}

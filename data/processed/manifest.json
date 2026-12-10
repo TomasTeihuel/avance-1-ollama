@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-09T23:59:08.484Z",
+  "dataset": {
+    "name": "SQuAD 2.0 - subconjunto reproducible para Ollama",
+    "source_url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+    "license": "CC BY-SA 4.0",
+    "source_access_date": "2026-12-09",
+    "source_sha256": "80A5225E94905956A6446D296CA1093975C4D3B3260F1D6C8F68BC2AB77182D8",
+    "language": "English",
+    "selection_seed": 20261209,
+    "split": {
+      "development": {
+        "answerable": 16,
+        "unanswerable": 4
+      },
+      "test": {
+        "answerable": 16,
+        "unanswerable": 4
+      }
+    }
+  },
+  "source_version": "v2.0",
+  "source_counts": {
+    "answerable": 5928,
+    "unanswerable": 5945
+  },
+  "selection": {
+    "documents": 40,
+    "questions": 40,
+    "development": {
+      "total": 20,
+      "answerable": 16,
+      "unanswerable": 4
+    },
+    "test": {
+      "total": 20,
+      "answerable": 16,
+      "unanswerable": 4
+    }
+  },
+  "leakage_controls": [
+    "Los documentos se almacenan separados de preguntas y respuestas.",
+    "Las preguntas y respuestas de referencia no se incorporan al contenido documental.",
+    "La particion test no se usa para seleccionar el modelo en el Avance 1.",
+    "Cada contexto se utiliza una sola vez para evitar duplicados."
+  ]
+}

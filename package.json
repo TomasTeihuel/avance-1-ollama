@@ -1,0 +1,19 @@
+{
+  "name": "avance-1-ollama-squad",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evaluacion reproducible de LLMs locales en Ollama con un corpus personalizado de SQuAD 2.0.",
+  "scripts": {
+    "prepare": "node scripts/prepare-corpus.mjs",
+    "check": "node scripts/check-environment.mjs",
+    "pull": "node scripts/pull-models.mjs",
+    "experiment": "node scripts/run-experiment.mjs",
+    "analyze": "node scripts/analyze-results.mjs",
+    "report": "node scripts/build-report.mjs",
+    "all": "npm run prepare && npm run check && npm run experiment && npm run analyze && npm run report"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
