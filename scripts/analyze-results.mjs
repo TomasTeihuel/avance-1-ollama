@@ -201,11 +201,11 @@ writeJson('results/analysis.json', {
   selected_model: decision[0].model,
   representative_cases: representativeCases,
   limitations: [
-    'El subconjunto es pequeno y proviene de un benchmark publico que podria haber estado presente en datos de preentrenamiento.',
-    'F1 y Exact Match penalizan parafrasis correctas; el soporte documental lexico es una aproximacion automatica, no una evaluacion humana.',
+    'El subconjunto es pequeño y proviene de un benchmark público que podría haber estado presente en datos de preentrenamiento.',
+    'F1 y Exact Match penalizan paráfrasis correctas; el soporte documental léxico es una aproximación automática, no una evaluación humana.',
     'Las mediciones de GPU se obtienen por muestreo de nvidia-smi y pueden no capturar picos muy breves.',
-    'La comparacion se limita a una configuracion cuantizada por modelo y a preguntas en ingles.',
-    'La seleccion es valida para este hardware, corpus, prompt y ponderaciones; no generaliza automaticamente a otros escenarios.'
+    'La comparación se limita a una configuración cuantizada por modelo y a preguntas en inglés.',
+    'La selección es válida para este hardware, corpus, prompt y ponderaciones; no generaliza automáticamente a otros escenarios.'
   ]
 });
 

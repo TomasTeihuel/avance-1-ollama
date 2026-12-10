@@ -1,5 +1,5 @@
 {
-  "analyzed_at": "2026-12-10T00:04:13.684Z",
+  "analyzed_at": "2026-12-10T02:04:09.889Z",
   "expected_runs": 120,
   "successful_runs": 120,
   "failed_runs": 0,
@@ -307,10 +307,10 @@
     }
   ],
   "limitations": [
-    "El subconjunto es pequeno y proviene de un benchmark publico que podria haber estado presente en datos de preentrenamiento.",
-    "F1 y Exact Match penalizan parafrasis correctas; el soporte documental lexico es una aproximacion automatica, no una evaluacion humana.",
+    "El subconjunto es pequeño y proviene de un benchmark público que podría haber estado presente en datos de preentrenamiento.",
+    "F1 y Exact Match penalizan paráfrasis correctas; el soporte documental léxico es una aproximación automática, no una evaluación humana.",
     "Las mediciones de GPU se obtienen por muestreo de nvidia-smi y pueden no capturar picos muy breves.",
-    "La comparacion se limita a una configuracion cuantizada por modelo y a preguntas en ingles.",
-    "La seleccion es valida para este hardware, corpus, prompt y ponderaciones; no generaliza automaticamente a otros escenarios."
+    "La comparación se limita a una configuración cuantizada por modelo y a preguntas en inglés.",
+    "La selección es válida para este hardware, corpus, prompt y ponderaciones; no generaliza automáticamente a otros escenarios."
   ]
 }
