@@ -4,6 +4,8 @@ Proyecto reproducible para comparar tres modelos locales de familias distintas s
 
 ## Estructura
 
+El [notebook Jupyter del avance](Avance_1_Ollama.ipynb) muestra el análisis ejecutado, un caso con evidencia y una consulta opcional a Ollama.
+
 - `config/`: modelos, licencias y parametros experimentales.
 - `data/raw/`: fuente original SQuAD 2.0.
 - `data/processed/`: 40 contextos y 40 preguntas separados, con trazabilidad.
