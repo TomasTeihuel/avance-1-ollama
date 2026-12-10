@@ -1,4 +1,4 @@
-# Avance 1 - Evaluacion de LLMs con Ollama
+# Avance 1 - Evaluación de LLMs con Ollama
 
 Proyecto reproducible para comparar tres modelos locales de familias distintas sobre un corpus personalizado derivado de SQuAD 2.0.
 
@@ -9,11 +9,11 @@ El [notebook Jupyter del avance](Avance_1_Ollama.ipynb) muestra el análisis eje
 - `config/`: modelos, licencias y parametros experimentales.
 - `data/raw/`: fuente original SQuAD 2.0.
 - `data/processed/`: 40 contextos y 40 preguntas separados, con trazabilidad.
-- `scripts/`: preparacion, ejecucion, analisis e informe.
-- `results/`: respuestas, metricas, graficos y matriz de decision.
+- `scripts/`: preparación, ejecución, análisis e informe.
+- `results/`: respuestas, métricas, gráficos y matriz de decisión.
 - `report/`: informe final en HTML, Markdown y PDF.
 
-## Reproduccion
+## Reproducción
 
 ```powershell
 npm run prepare
@@ -31,4 +31,4 @@ El experimento ejecuta 3 modelos x 20 preguntas de desarrollo x 2 repeticiones =
 - `llama3.2:3b`
 - `gemma3:4b-it-q4_K_M`
 
-Todos se ejecutan con temperatura 0, semilla 42, `num_ctx=4096` y cuantizacion Q4_K_M.
+Todos se ejecutan con temperatura 0, semilla 42, `num_ctx=4096` y cuantización Q4_K_M.
