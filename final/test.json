@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "TEST-01",
+    "mode": "sin_documentos",
+    "question": "How much Saharan dust falls over the Amazon basin each year?",
+    "answerable": true,
+    "references": [
+      "27.7 million tons",
+      "27.7 million tons",
+      "27.7 million tons"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 72689.754
+  },
+  {
+    "id": "TEST-01",
+    "mode": "rag",
+    "question": "How much Saharan dust falls over the Amazon basin each year?",
+    "answerable": true,
+    "references": [
+      "27.7 million tons",
+      "27.7 million tons",
+      "27.7 million tons"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-021:0",
+        "doc": "DOC-021",
+        "text": "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 4,
+        "article": 10,
+        "start": 0,
+        "end": 586,
+        "score": 0.9254063426488063
+      },
+      {
+        "id": "DOC-030:0",
+        "doc": "DOC-030",
+        "text": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100. However, simulations of Amazon basin climate change across many different models are not consistent in their estimation of any rainfall response, ranging from weak increases to strong decreases. The result indicates that the rainforest could be threatened though the 21st century by climate change in addition to deforestation.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 10,
+        "start": 0,
+        "end": 617,
+        "score": 0.7381547272808902
+      },
+      {
+        "id": "DOC-022:0",
+        "doc": "DOC-022",
+        "text": "In the centre of Basel, the first major city in the course of the stream, is located the \"Rhine knee\"; this is a major bend, where the overall direction of the Rhine changes from West to North. Here the High Rhine ends. Legally, the Central Bridge is the boundary between High and Upper Rhine. The river now flows North as Upper Rhine through the Upper Rhine Plain, which is about 300 km long and up to 40 km wide. The most important tributaries in this area are the Ill below of Strasbourg, the Neckar in Mannheim and the Main across from Mainz. In Mainz, the Rhine leaves the Upper Rhine Valley and flows through the Mainz Basin.",
+        "title": "Rhine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 9,
+        "article": 28,
+        "start": 0,
+        "end": 631,
+        "score": 0.3535134767431677
+      }
+    ],
+    "score": 1.0,
+    "answer": "27.7 million tons",
+    "sources": [
+      {
+        "id": "DOC-021:0",
+        "doc": "DOC-021",
+        "text": "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 4,
+        "article": 10,
+        "start": 0,
+        "end": 586,
+        "score": 0.9254063426488063,
+        "quote": "27.7 million tons (15%) of dust fall over the Amazon basin"
+      }
+    ],
+    "raw": "{\"answer\": \"27.7 million tons\", \"id\": \"DOC-021:0\", \"quote\": \"27.7 million tons (15%) of dust fall over the Amazon basin\"}",
+    "duration_ms": 997.9173
+  },
+  {
+    "id": "TEST-02",
+    "mode": "sin_documentos",
+    "question": "What is the bend of Rhine in Basel called?",
+    "answerable": true,
+    "references": [
+      "Rhine knee",
+      "Rhine knee",
+      "Rhine knee"
+    ],
+    "retrieved": null,
+    "score": 0.2,
+    "answer": "The bend of the Rhine in Basel is called the *Rheinknie*.",
+    "sources": [],
+    "raw": "{\"answer\": \"The bend of the Rhine in Basel is called the *Rheinknie*.\"}",
+    "duration_ms": 471.9568
+  },
+  {
+    "id": "TEST-02",
+    "mode": "rag",
+    "question": "What is the bend of Rhine in Basel called?",
+    "answerable": true,
+    "references": [
+      "Rhine knee",
+      "Rhine knee",
+      "Rhine knee"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-022:0",
+        "doc": "DOC-022",
+        "text": "In the centre of Basel, the first major city in the course of the stream, is located the \"Rhine knee\"; this is a major bend, where the overall direction of the Rhine changes from West to North. Here the High Rhine ends. Legally, the Central Bridge is the boundary between High and Upper Rhine. The river now flows North as Upper Rhine through the Upper Rhine Plain, which is about 300 km long and up to 40 km wide. The most important tributaries in this area are the Ill below of Strasbourg, the Neckar in Mannheim and the Main across from Mainz. In Mainz, the Rhine leaves the Upper Rhine Valley and flows through the Mainz Basin.",
+        "title": "Rhine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 9,
+        "article": 28,
+        "start": 0,
+        "end": 631,
+        "score": 0.939473182387011
+      },
+      {
+        "id": "DOC-038:0",
+        "doc": "DOC-038",
+        "text": "In 1781 James Watt patented a steam engine that produced continuous rotary motion. Watt's ten-horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 6,
+        "start": 0,
+        "end": 705,
+        "score": 0.38799824438554764
+      },
+      {
+        "id": "DOC-021:0",
+        "doc": "DOC-021",
+        "text": "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 4,
+        "article": 10,
+        "start": 0,
+        "end": 586,
+        "score": 0.356171621840475
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"the \\\"Rhine knee\\\"\", \"id\": \"DOC-022\", \"quote\": \"\\\"Rhine knee\\\"\"}",
+    "duration_ms": 6531.8035
+  },
+  {
+    "id": "TEST-03",
+    "mode": "sin_documentos",
+    "question": "When did the Yuan people suffer a series of natural disasters?",
+    "answerable": true,
+    "references": [
+      "From the late 1340s onwards",
+      "1340s onwards",
+      "the late 1340s"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 294.9529
+  },
+  {
+    "id": "TEST-03",
+    "mode": "rag",
+    "question": "When did the Yuan people suffer a series of natural disasters?",
+    "answerable": true,
+    "references": [
+      "From the late 1340s onwards",
+      "1340s onwards",
+      "the late 1340s"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-010:0",
+        "doc": "DOC-010",
+        "text": "While the existence of these central government departments and the Six Ministries (which had been introduced since the Sui and Tang dynasties) gave a Sinicized image in the Yuan administration, the actual functions of these ministries also reflected how Mongolian priorities and policies reshaped and redirected those institutions. For example, the authority of the Yuan legal system, the Ministry of Justice, did not extend to legal cases involving Mongols and Semuren, who had separate courts of justice. Cases involving members of more than one ethnic group were decided by a mixed board consisting of Chinese and Mongols. Another example was the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 28,
+        "article": 24,
+        "start": 0,
+        "end": 773,
+        "score": 0.6649237561774068
+      },
+      {
+        "id": "DOC-010:647",
+        "doc": "DOC-010",
+        "text": "the insignificance of the Ministry of War compared with native Chinese dynasties, as the real military authority in Yuan times resided in the Privy Council.",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 28,
+        "article": 24,
+        "start": 647,
+        "end": 803,
+        "score": 0.6522897640699985
+      },
+      {
+        "id": "DOC-023:0",
+        "doc": "DOC-023",
+        "text": "From the late 1340s onwards, people in the countryside suffered from frequent natural disasters such as droughts, floods and the resulting famines, and the government's lack of effective policy led to a loss of popular support. In 1351, the Red Turban Rebellion started and grew into a nationwide uprising. In 1354, when Toghtogha led a large army to crush the Red Turban rebels, Toghun Temür suddenly dismissed him for fear of betrayal. This resulted in Toghun Temür's restoration of power on the one hand and a rapid weakening of the central government on the other. He had no choice but to rely on local warlords' military power, and gradually lost his interest in politics and ceased to intervene in political",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 21,
+        "article": 24,
+        "start": 0,
+        "end": 713,
+        "score": 0.564153671262297
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"From the late 1340s onwards, people in the countryside suffered from frequent natural disasters such as droughts, floods and the resulting famines.\",\n  \"id\": \"DOC-023\",\n  \"quote\": \"From the late 1340s onwards, people in the countryside suffered from frequent natural disasters such as droughts, floods and the resulting famines, and the government's lack of effective policy led to a loss of popular support.\"\n}",
+    "duration_ms": 1726.2597
+  },
+  {
+    "id": "TEST-04",
+    "mode": "sin_documentos",
+    "question": "What is the population of the second largest city in California?",
+    "answerable": true,
+    "references": [
+      "1.3 million",
+      "1.3 million",
+      "San Diego"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "Los Angeles",
+    "sources": [],
+    "raw": "{\"answer\": \"Los Angeles\"}",
+    "duration_ms": 313.7896
+  },
+  {
+    "id": "TEST-04",
+    "mode": "rag",
+    "question": "What is the population of the second largest city in California?",
+    "answerable": true,
+    "references": [
+      "1.3 million",
+      "1.3 million",
+      "San Diego"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-024:0",
+        "doc": "DOC-024",
+        "text": "Los Angeles (at 3.7 million people) and San Diego (at 1.3 million people), both in southern California, are the two largest cities in all of California (and two of the eight largest cities in the United States). In southern California there are also twelve cities with more than 200,000 residents and 34 cities over 100,000 in population. Many of southern California's most developed cities lie along or in close proximity to the coast, with the exception of San Bernardino and Riverside.",
+        "title": "Southern_California",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 23,
+        "article": 2,
+        "start": 0,
+        "end": 488,
+        "score": 0.8255974220975704
+      },
+      {
+        "id": "DOC-014:645",
+        "doc": "DOC-014",
+        "text": "extreme sports events, including the X Games, Boost Mobile Pro, and the U.S. Open of Surfing are all in southern California. Southern California is also important to the world of yachting. The annual Transpacific Yacht Race, or Transpac, from Los Angeles to Hawaii, is one of yachting's premier events. The San Diego Yacht Club held the America's Cup, the most prestigious prize in yachting, from 1988 to 1995 and hosted three America's Cup races during that time.",
+        "title": "Southern_California",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 2,
+        "start": 645,
+        "end": 1109,
+        "score": 0.6491392808058408
+      },
+      {
+        "id": "DOC-014:0",
+        "doc": "DOC-014",
+        "text": "Southern California is also home to a large home grown surf and skateboard culture. Companies such as Volcom, Quiksilver, No Fear, RVCA, and Body Glove are all headquartered here. Professional skateboarder Tony Hawk, professional surfers Rob Machado, Tim Curran, Bobby Martinez, Pat O'Connell, Dane Reynolds, and Chris Ward, and professional snowboarder Shaun White live in southern California. Some of the world's legendary surf spots are in southern California as well, including Trestles, Rincon, The Wedge, Huntington Beach, and Malibu, and it is second only to the island of Oahu in terms of famous surf breaks. Some of the world's biggest extreme sports events, including the X Games, Boost Mobile Pro, and the U.S. Open of Surfing are all in southern",
+        "title": "Southern_California",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 2,
+        "start": 0,
+        "end": 757,
+        "score": 0.5947927512996267
+      }
+    ],
+    "score": 1.0,
+    "answer": "1.3 million",
+    "sources": [
+      {
+        "id": "DOC-024:0",
+        "doc": "DOC-024",
+        "text": "Los Angeles (at 3.7 million people) and San Diego (at 1.3 million people), both in southern California, are the two largest cities in all of California (and two of the eight largest cities in the United States). In southern California there are also twelve cities with more than 200,000 residents and 34 cities over 100,000 in population. Many of southern California's most developed cities lie along or in close proximity to the coast, with the exception of San Bernardino and Riverside.",
+        "title": "Southern_California",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 23,
+        "article": 2,
+        "start": 0,
+        "end": 488,
+        "score": 0.8255974220975704,
+        "quote": "San Diego (at 1.3 million people)"
+      }
+    ],
+    "raw": "{\n  \"answer\": \"1.3 million\",\n  \"id\": \"DOC-024:0\",\n  \"quote\": \"San Diego (at 1.3 million people)\"\n}",
+    "duration_ms": 921.6055
+  },
+  {
+    "id": "TEST-05",
+    "mode": "sin_documentos",
+    "question": "What cannot be solved by mechanical application of mathematical steps?",
+    "answerable": false,
+    "references": [],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "{}",
+    "sources": [],
+    "raw": "{\"answer\": \"{}\"}",
+    "duration_ms": 431.4663
+  },
+  {
+    "id": "TEST-05",
+    "mode": "rag",
+    "question": "What cannot be solved by mechanical application of mathematical steps?",
+    "answerable": false,
+    "references": [],
+    "retrieved": [
+      {
+        "id": "DOC-025:0",
+        "doc": "DOC-025",
+        "text": "Computational complexity theory is a branch of the theory of computation in theoretical computer science that focuses on classifying computational problems according to their inherent difficulty, and relating those classes to each other. A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 0,
+        "article": 1,
+        "start": 0,
+        "end": 482,
+        "score": 0.9978914035392341
+      },
+      {
+        "id": "DOC-029:0",
+        "doc": "DOC-029",
+        "text": "Analogous definitions can be made for space requirements. Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource. Complexity measures are very generally defined by the Blum complexity axioms. Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 18,
+        "article": 1,
+        "start": 0,
+        "end": 407,
+        "score": 0.9094956649255379
+      },
+      {
+        "id": "DOC-020:0",
+        "doc": "DOC-020",
+        "text": "If a problem X is in C and hard for C, then X is said to be complete for C. This means that X is the hardest problem in C. (Since many problems could be equally hard, one might say that X is one of the hardest problems in C.) Thus the class of NP-complete problems contains the most difficult problems in NP, in the sense that they are the ones most likely not to be in P. Because the problem P = NP is not solved, being able to reduce a known NP-complete problem, Π2, to another problem, Π1, would indicate that there is no known polynomial-time solution for Π1. This is because a polynomial-time solution to Π1 would",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 32,
+        "article": 1,
+        "start": 0,
+        "end": 618,
+        "score": 0.22945680527362636
+      }
+    ],
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"Problems that are not amenable to being solved by a computer.\",\n  \"id\": \"DOC-025\",\n  \"quote\": \"A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm.\"\n}",
+    "duration_ms": 1436.4194
+  },
+  {
+    "id": "TEST-06",
+    "mode": "sin_documentos",
+    "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+    "answerable": true,
+    "references": [
+      "random access machines",
+      "random access machines",
+      "random access machines"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "{}",
+    "sources": [],
+    "raw": "{\"answer\": \"{}\"}",
+    "duration_ms": 319.3579
+  },
+  {
+    "id": "TEST-06",
+    "mode": "rag",
+    "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+    "answerable": true,
+    "references": [
+      "random access machines",
+      "random access machines",
+      "random access machines"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-026:0",
+        "doc": "DOC-026",
+        "text": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 1,
+        "start": 0,
+        "end": 421,
+        "score": 0.9886818189648282
+      },
+      {
+        "id": "DOC-027:0",
+        "doc": "DOC-027",
+        "text": "Rail transport in Victoria is provided by several private and public railway operators who operate over government-owned lines. Major operators include: Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs; V/Line which is now owned by the Victorian Government, operates a concentrated service to major regional centres, as well as long distance services on other lines; Pacific National, CFCL Australia which operate freight services; Great Southern Rail which operates The Overland Melbourne—Adelaide; and NSW TrainLink which operates XPTs Melbourne—Sydney.",
+        "title": "Victoria_(Australia)",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 14,
+        "article": 4,
+        "start": 0,
+        "end": 617,
+        "score": 0.289049190296311
+      },
+      {
+        "id": "DOC-030:0",
+        "doc": "DOC-030",
+        "text": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100. However, simulations of Amazon basin climate change across many different models are not consistent in their estimation of any rainfall response, ranging from weak increases to strong decreases. The result indicates that the rainforest could be threatened though the 21st century by climate change in addition to deforestation.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 10,
+        "start": 0,
+        "end": 617,
+        "score": 0.28130977643008015
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{}",
+    "duration_ms": 375.4882
+  },
+  {
+    "id": "TEST-07",
+    "mode": "sin_documentos",
+    "question": "Which rail line operates in Melbourne?",
+    "answerable": true,
+    "references": [
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "The Suburban Rail Link",
+    "sources": [],
+    "raw": "{\"answer\": \"The Suburban Rail Link\"}",
+    "duration_ms": 358.688
+  },
+  {
+    "id": "TEST-07",
+    "mode": "rag",
+    "question": "Which rail line operates in Melbourne?",
+    "answerable": true,
+    "references": [
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne",
+      "Metro Trains Melbourne"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-027:0",
+        "doc": "DOC-027",
+        "text": "Rail transport in Victoria is provided by several private and public railway operators who operate over government-owned lines. Major operators include: Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs; V/Line which is now owned by the Victorian Government, operates a concentrated service to major regional centres, as well as long distance services on other lines; Pacific National, CFCL Australia which operate freight services; Great Southern Rail which operates The Overland Melbourne—Adelaide; and NSW TrainLink which operates XPTs Melbourne—Sydney.",
+        "title": "Victoria_(Australia)",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 14,
+        "article": 4,
+        "start": 0,
+        "end": 617,
+        "score": 0.9938625344030515
+      },
+      {
+        "id": "DOC-026:0",
+        "doc": "DOC-026",
+        "text": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 1,
+        "start": 0,
+        "end": 421,
+        "score": 0.3202063372302728
+      },
+      {
+        "id": "DOC-022:0",
+        "doc": "DOC-022",
+        "text": "In the centre of Basel, the first major city in the course of the stream, is located the \"Rhine knee\"; this is a major bend, where the overall direction of the Rhine changes from West to North. Here the High Rhine ends. Legally, the Central Bridge is the boundary between High and Upper Rhine. The river now flows North as Upper Rhine through the Upper Rhine Plain, which is about 300 km long and up to 40 km wide. The most important tributaries in this area are the Ill below of Strasbourg, the Neckar in Mannheim and the Main across from Mainz. In Mainz, the Rhine leaves the Upper Rhine Valley and flows through the Mainz Basin.",
+        "title": "Rhine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 9,
+        "article": 28,
+        "start": 0,
+        "end": 631,
+        "score": 0.2770116235767285
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"Metro Trains Melbourne, V/Line, Pacific National, CFCL Australia, Great Southern Rail, NSW TrainLink\",\n  \"id\": \"DOC-027:0\",\n  \"quote\": \"\\\"Metro Trains Melbourne which runs an extensive, electrified, passenger system throughout Melbourne and suburbs\\\"\"\n}",
+    "duration_ms": 1315.5663
+  },
+  {
+    "id": "TEST-08",
+    "mode": "sin_documentos",
+    "question": "How is the process of allocating seats repeated until all available seats have been determined?",
+    "answerable": true,
+    "references": [
+      "iteratively",
+      "iteratively",
+      "iteratively"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 271.5898
+  },
+  {
+    "id": "TEST-08",
+    "mode": "rag",
+    "question": "How is the process of allocating seats repeated until all available seats have been determined?",
+    "answerable": true,
+    "references": [
+      "iteratively",
+      "iteratively",
+      "iteratively"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-028:0",
+        "doc": "DOC-028",
+        "text": "The total number of seats in the Parliament are allocated to parties proportionally to the number of votes received in the second vote of the ballot using the d'Hondt method. For example, to determine who is awarded the first list seat, the number of list votes cast for each party is divided by one plus the number of seats the party won in the region (at this point just constituency seats). The party with the highest quotient is awarded the seat, which is then added to its constituency seats in allocating the second seat. This is repeated iteratively until all available list seats are allocated.",
+        "title": "Scottish_Parliament",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 34,
+        "article": 29,
+        "start": 0,
+        "end": 602,
+        "score": 0.9907310644890817
+      },
+      {
+        "id": "DOC-031:0",
+        "doc": "DOC-031",
+        "text": "Engineering News-Record (ENR) is a trade magazine for the construction industry. Each year, ENR compiles and reports on data about the size of design and construction companies. They publish a list of the largest companies in the United States (Top-40) and also a list the largest global firms (Top-250, by amount of work they are doing outside their home country). In 2014, ENR compiled the data in nine market segments. It was divided as transportation, petroleum, buildings, power, industrial, water, manufacturing, sewer/waste, telecom, hazardous waste plus a tenth category for other projects. In their reporting on the Top 400, they used data on transportation, sewer, hazardous waste and water to rank firms as heavy contractors.",
+        "title": "Construction",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 18,
+        "start": 0,
+        "end": 736,
+        "score": 0.2451678545400325
+      },
+      {
+        "id": "DOC-038:0",
+        "doc": "DOC-038",
+        "text": "In 1781 James Watt patented a steam engine that produced continuous rotary motion. Watt's ten-horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 6,
+        "start": 0,
+        "end": 705,
+        "score": 0.23653312386217157
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"This is repeated iteratively until all available list seats are allocated.\", \"id\": \"DOC-028\", \"quote\": \"This is repeated iteratively until all available list seats are allocated.\"}",
+    "duration_ms": 6731.5612
+  },
+  {
+    "id": "TEST-09",
+    "mode": "sin_documentos",
+    "question": "What is typically used to broadly define complexity measures?",
+    "answerable": true,
+    "references": [
+      "Blum complexity axioms",
+      "the Blum complexity axioms",
+      "the Blum complexity axioms"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 287.2598
+  },
+  {
+    "id": "TEST-09",
+    "mode": "rag",
+    "question": "What is typically used to broadly define complexity measures?",
+    "answerable": true,
+    "references": [
+      "Blum complexity axioms",
+      "the Blum complexity axioms",
+      "the Blum complexity axioms"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-029:0",
+        "doc": "DOC-029",
+        "text": "Analogous definitions can be made for space requirements. Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource. Complexity measures are very generally defined by the Blum complexity axioms. Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 18,
+        "article": 1,
+        "start": 0,
+        "end": 407,
+        "score": 0.9720306772856127
+      },
+      {
+        "id": "DOC-025:0",
+        "doc": "DOC-025",
+        "text": "Computational complexity theory is a branch of the theory of computation in theoretical computer science that focuses on classifying computational problems according to their inherent difficulty, and relating those classes to each other. A computational problem is understood to be a task that is in principle amenable to being solved by a computer, which is equivalent to stating that the problem may be solved by mechanical application of mathematical steps, such as an algorithm.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 0,
+        "article": 1,
+        "start": 0,
+        "end": 482,
+        "score": 0.8935661685132367
+      },
+      {
+        "id": "DOC-016:0",
+        "doc": "DOC-016",
+        "text": "The Royal Geographical Society of London and other geographical societies in Europe had great influence and were able to fund travelers who would come back with tales of their discoveries. These societies also served as a space for travellers to share these stories.Political geographers such as Friedrich Ratzel of Germany and Halford Mackinder of Britain also supported imperialism. Ratzel believed expansion was necessary for a state’s survival while Mackinder supported Britain’s imperial expansion; these two arguments dominated the discipline for decades.",
+        "title": "Imperialism",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 31,
+        "start": 0,
+        "end": 561,
+        "score": 0.28529564843716193
+      }
+    ],
+    "score": 0.16666666666666666,
+    "answer": "any complexity measure can be viewed as a computational resource",
+    "sources": [
+      {
+        "id": "DOC-029:0",
+        "doc": "DOC-029",
+        "text": "Analogous definitions can be made for space requirements. Although time and space are the most well-known complexity resources, any complexity measure can be viewed as a computational resource. Complexity measures are very generally defined by the Blum complexity axioms. Other complexity measures used in complexity theory include communication complexity, circuit complexity, and decision tree complexity.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 18,
+        "article": 1,
+        "start": 0,
+        "end": 407,
+        "score": 0.9720306772856127,
+        "quote": "Complexity measures are very generally defined by the Blum complexity axioms."
+      }
+    ],
+    "raw": "{\n  \"answer\": \"any complexity measure can be viewed as a computational resource\",\n  \"id\": \"DOC-029:0\",\n  \"quote\": \"Complexity measures are very generally defined by the Blum complexity axioms.\"\n}",
+    "duration_ms": 1019.0418
+  },
+  {
+    "id": "TEST-10",
+    "mode": "sin_documentos",
+    "question": "Increased rainfall and decreased temperatures may make what unsustainable?",
+    "answerable": false,
+    "references": [],
+    "retrieved": null,
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 306.773
+  },
+  {
+    "id": "TEST-10",
+    "mode": "rag",
+    "question": "Increased rainfall and decreased temperatures may make what unsustainable?",
+    "answerable": false,
+    "references": [],
+    "retrieved": [
+      {
+        "id": "DOC-030:0",
+        "doc": "DOC-030",
+        "text": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100. However, simulations of Amazon basin climate change across many different models are not consistent in their estimation of any rainfall response, ranging from weak increases to strong decreases. The result indicates that the rainforest could be threatened though the 21st century by climate change in addition to deforestation.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 10,
+        "start": 0,
+        "end": 617,
+        "score": 0.9988855293398243
+      },
+      {
+        "id": "DOC-021:0",
+        "doc": "DOC-021",
+        "text": "NASA's CALIPSO satellite has measured the amount of dust transported by wind from the Sahara to the Amazon: an average 182 million tons of dust are windblown out of the Sahara each year, at 15 degrees west longitude, across 1,600 miles (2,600 km) over the Atlantic Ocean (some dust falls into the Atlantic), then at 35 degrees West longitude at the eastern coast of South America, 27.7 million tons (15%) of dust fall over the Amazon basin, 132 million tons of dust remain in the air, 43 million tons of dust are windblown and falls on the Caribbean Sea, past 75 degrees west longitude.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 4,
+        "article": 10,
+        "start": 0,
+        "end": 586,
+        "score": 0.5120500806849873
+      },
+      {
+        "id": "DOC-026:0",
+        "doc": "DOC-026",
+        "text": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
+        "title": "Computational_complexity_theory",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 1,
+        "start": 0,
+        "end": 421,
+        "score": 0.1987203634643831
+      }
+    ],
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"the Amazon rainforest\", \"id\": \"DOC-030\", \"quote\": \"One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100.\"}",
+    "duration_ms": 1336.2768
+  },
+  {
+    "id": "TEST-11",
+    "mode": "sin_documentos",
+    "question": "What compiles and reports on data about the size of design and construction companies?",
+    "answerable": true,
+    "references": [
+      "ENR",
+      "Engineering News-Record (ENR)",
+      "Engineering News-Record (ENR)"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 299.9139
+  },
+  {
+    "id": "TEST-11",
+    "mode": "rag",
+    "question": "What compiles and reports on data about the size of design and construction companies?",
+    "answerable": true,
+    "references": [
+      "ENR",
+      "Engineering News-Record (ENR)",
+      "Engineering News-Record (ENR)"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-031:0",
+        "doc": "DOC-031",
+        "text": "Engineering News-Record (ENR) is a trade magazine for the construction industry. Each year, ENR compiles and reports on data about the size of design and construction companies. They publish a list of the largest companies in the United States (Top-40) and also a list the largest global firms (Top-250, by amount of work they are doing outside their home country). In 2014, ENR compiled the data in nine market segments. It was divided as transportation, petroleum, buildings, power, industrial, water, manufacturing, sewer/waste, telecom, hazardous waste plus a tenth category for other projects. In their reporting on the Top 400, they used data on transportation, sewer, hazardous waste and water to rank firms as heavy contractors.",
+        "title": "Construction",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 18,
+        "start": 0,
+        "end": 736,
+        "score": 0.9847771610938401
+      },
+      {
+        "id": "DOC-013:0",
+        "doc": "DOC-013",
+        "text": "Construction is the process of constructing a building or infrastructure. Construction differs from manufacturing in that manufacturing typically involves mass production of similar items without a designated purchaser, while construction typically takes place on location for a known client. Construction as an industry comprises six to nine percent of the gross domestic product of developed countries. Construction starts with planning,[citation needed] design, and financing and continues until the project is built and ready for use.",
+        "title": "Construction",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 0,
+        "article": 18,
+        "start": 0,
+        "end": 538,
+        "score": 0.7332842479884079
+      },
+      {
+        "id": "DOC-038:0",
+        "doc": "DOC-038",
+        "text": "In 1781 James Watt patented a steam engine that produced continuous rotary motion. Watt's ten-horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 6,
+        "start": 0,
+        "end": 705,
+        "score": 0.5102597118223211
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"ENR compiles and reports on data about the size of design and construction companies.\",\n  \"id\": \"DOC-031\",\n  \"quote\": \"Each year, ENR compiles and reports on data about the size of design and construction companies.\"\n}",
+    "duration_ms": 1228.8619
+  },
+  {
+    "id": "TEST-12",
+    "mode": "sin_documentos",
+    "question": "What does the Beroe eat?",
+    "answerable": true,
+    "references": [
+      "other ctenophores",
+      "ctenophores",
+      "other ctenophores"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 299.9842
+  },
+  {
+    "id": "TEST-12",
+    "mode": "rag",
+    "question": "What does the Beroe eat?",
+    "answerable": true,
+    "references": [
+      "other ctenophores",
+      "ctenophores",
+      "other ctenophores"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-032:629",
+        "doc": "DOC-032",
+        "text": "situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population. The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores.",
+        "title": "Ctenophora",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 11,
+        "start": 629,
+        "end": 895,
+        "score": 0.9207257013891719
+      },
+      {
+        "id": "DOC-032:0",
+        "doc": "DOC-032",
+        "text": "Ctenophores may be abundant during the summer months in some coastal locations, but in other places they are uncommon and difficult to find. In bays where they occur in very high numbers, predation by ctenophores may control the populations of small zooplanktonic organisms such as copepods, which might otherwise wipe out the phytoplankton (planktonic plants), which are a vital part of marine food chains. One ctenophore, Mnemiopsis, has accidentally been introduced into the Black Sea, where it is blamed for causing fish stocks to collapse by eating both fish larvae and organisms that would otherwise have fed the fish. The situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis",
+        "title": "Ctenophora",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 11,
+        "start": 0,
+        "end": 771,
+        "score": 0.9175911267966055
+      },
+      {
+        "id": "DOC-012:585",
+        "doc": "DOC-012",
+        "text": "the engine. The more recent type of safety valve uses an adjustable spring-loaded valve, which is locked such that operators may not tamper with its adjustment unless a seal illegally is broken. This arrangement is considerably safer.[citation needed]",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 38,
+        "article": 6,
+        "start": 585,
+        "end": 836,
+        "score": 0.2747157761831561
+      }
+    ],
+    "score": 0.5714285714285714,
+    "answer": "Beroe preys on other ctenophores.",
+    "sources": [
+      {
+        "id": "DOC-032:629",
+        "doc": "DOC-032",
+        "text": "situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population. The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores.",
+        "title": "Ctenophora",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 11,
+        "start": 629,
+        "end": 895,
+        "score": 0.9207257013891719,
+        "quote": "as Beroe preys on other ctenophores."
+      }
+    ],
+    "raw": "{\"answer\": \"Beroe preys on other ctenophores.\", \"id\": \"DOC-032:629\", \"quote\": \"as Beroe preys on other ctenophores.\"}",
+    "duration_ms": 988.1907
+  },
+  {
+    "id": "TEST-13",
+    "mode": "sin_documentos",
+    "question": "Who operated the vBSN network",
+    "answerable": true,
+    "references": [
+      "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF",
+      "MCI Telecommunications",
+      "National Science Foundation"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 282.2044
+  },
+  {
+    "id": "TEST-13",
+    "mode": "rag",
+    "question": "Who operated the vBSN network",
+    "answerable": true,
+    "references": [
+      "The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF",
+      "MCI Telecommunications",
+      "National Science Foundation"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-033:0",
+        "doc": "DOC-033",
+        "text": "The Very high-speed Backbone Network Service (vBNS) came on line in April 1995 as part of a National Science Foundation (NSF) sponsored project to provide high-speed interconnection between NSF-sponsored supercomputing centers and select access points in the United States. The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF. By 1998, the vBNS had grown to connect more than 100 universities and research and engineering institutions via 12 national points of presence with DS-3 (45 Mbit/s), OC-3c (155 Mbit/s), and OC-12c (622 Mbit/s) links on an all OC-12c backbone, a substantial engineering feat for that time. The vBNS installed one of the first ever production OC-48c (2.5 Gbit/s) IP links in February 1999 and",
+        "title": "Packet_switching",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 22,
+        "article": 13,
+        "start": 0,
+        "end": 774,
+        "score": 0.9249080608674256
+      },
+      {
+        "id": "DOC-033:662",
+        "doc": "DOC-033",
+        "text": "that time. The vBNS installed one of the first ever production OC-48c (2.5 Gbit/s) IP links in February 1999 and went on to upgrade the entire backbone to OC-48c.",
+        "title": "Packet_switching",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 22,
+        "article": 13,
+        "start": 662,
+        "end": 824,
+        "score": 0.8915415373240899
+      },
+      {
+        "id": "DOC-040:0",
+        "doc": "DOC-040",
+        "text": "For some decades prior to the First Palestine Intifada in 1987, the Muslim Brotherhood in Palestine took a \"quiescent\" stance towards Israel, focusing on preaching, education and social services, and benefiting from Israel's \"indulgence\" to build up a network of mosques and charitable organizations. As the First Intifada gathered momentum and Palestinian shopkeepers closed their shops in support of the uprising, the Brotherhood announced the formation of HAMAS (\"zeal\"), devoted to Jihad against Israel. Rather than being more moderate than the PLO, the 1988 Hamas charter took a more uncompromising stand, calling for the destruction of Israel and the establishment of an Islamic state in Palestine. It was soon competing with and then overtaking the PLO for control of the",
+        "title": "Islamism",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 25,
+        "article": 30,
+        "start": 0,
+        "end": 778,
+        "score": 0.3855779690664308
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"MCI Telecommunications\",\n  \"id\": \"DOC-033\",\n  \"quote\": \"The network was engineered and operated by MCI Telecommunications under a cooperative agreement with the NSF.\"\n}",
+    "duration_ms": 1129.1134
+  },
+  {
+    "id": "TEST-14",
+    "mode": "sin_documentos",
+    "question": "What cultures were part of Kublai's administration?",
+    "answerable": true,
+    "references": [
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists",
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists.",
+      "the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 300.7893
+  },
+  {
+    "id": "TEST-14",
+    "mode": "rag",
+    "question": "What cultures were part of Kublai's administration?",
+    "answerable": true,
+    "references": [
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists",
+      "Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists.",
+      "the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-034:0",
+        "doc": "DOC-034",
+        "text": "The system of bureaucracy created by Kublai Khan reflected various cultures in the empire, including that of the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists. While the official terminology of the institutions may indicate the government structure was almost purely that of native Chinese dynasties, the Yuan bureaucracy actually consisted of a mix of elements from different cultures. The Chinese-style elements of the bureaucracy mainly came from the native Tang, Song, as well as Khitan Liao and Jurchen Jin dynasties. Chinese advisers such as Liu Bingzhong and Yao Shu gave strong influence to Kublai's early court, and the central government administration was established within the first decade of Kublai's reign. This government adopted the traditional Chinese tripartite division of",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 27,
+        "article": 24,
+        "start": 0,
+        "end": 809,
+        "score": 0.9216822578259636
+      },
+      {
+        "id": "DOC-034:654",
+        "doc": "DOC-034",
+        "text": "government administration was established within the first decade of Kublai's reign. This government adopted the traditional Chinese tripartite division of authority among civil, military, and censorial offices, including the Central Secretariat (Zhongshu Sheng) to manage civil affairs, the Privy Council (Chinese: 樞密院) to manage military affairs, and the Censorate to conduct internal surveillance and inspection. The actual functions of both central and local government institutions, however, showed a major overlap between the civil and military jurisdictions, due to the Mongol traditional reliance on military institutions and offices as the core of governance. Nevertheless, such a civilian bureaucracy, with the Central Secretariat as the top institution that was (directly or indirectly) responsible for most other governmental agencies (such as the traditional",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 27,
+        "article": 24,
+        "start": 654,
+        "end": 1525,
+        "score": 0.7464721494443188
+      },
+      {
+        "id": "DOC-034:1383",
+        "doc": "DOC-034",
+        "text": "Secretariat as the top institution that was (directly or indirectly) responsible for most other governmental agencies (such as the traditional Chinese-style Six Ministries), was created in China. At various times another central government institution called the Department of State Affairs (Shangshu Sheng) that mainly dealt with finance was established (such as during the reign of Külüg Khan or Emperor Wuzong), but was usually abandoned shortly afterwards.",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 27,
+        "article": 24,
+        "start": 1383,
+        "end": 1843,
+        "score": 0.6613211305143064
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists\",\n  \"id\": \"DOC-034\",\n  \"quote\": \"The system of bureaucracy created by Kublai Khan reflected various cultures in the empire, including that of the Han Chinese, Khitans, Jurchens, Mongols, and Tibetan Buddhists.\"\n}",
+    "duration_ms": 1475.0009
+  },
+  {
+    "id": "TEST-15",
+    "mode": "sin_documentos",
+    "question": "When is short-term active memory acquired?",
+    "answerable": false,
+    "references": [],
+    "retrieved": null,
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{}",
+    "duration_ms": 171.1775
+  },
+  {
+    "id": "TEST-15",
+    "mode": "rag",
+    "question": "When is short-term active memory acquired?",
+    "answerable": false,
+    "references": [],
+    "retrieved": [
+      {
+        "id": "DOC-035:0",
+        "doc": "DOC-035",
+        "text": "Long-term active memory is acquired following infection by activation of B and T cells. Active immunity can also be generated artificially, through vaccination. The principle behind vaccination (also called immunization) is to introduce an antigen from a pathogen in order to stimulate the immune system and develop specific immunity against that particular pathogen without causing disease associated with that organism. This deliberate induction of an immune response is successful because it exploits the natural specificity of the immune system, as well as its inducibility. With infectious disease remaining one of the leading causes of death in the human population, vaccination represents the most effective manipulation of the immune system mankind has developed.",
+        "title": "Immune_system",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 30,
+        "article": 25,
+        "start": 0,
+        "end": 771,
+        "score": 0.9744715220087383
+      },
+      {
+        "id": "DOC-004:0",
+        "doc": "DOC-004",
+        "text": "The adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \"remembered\" by a signature antigen. The adaptive immune response is antigen-specific and requires the recognition of specific \"non-self\" antigens during a process called antigen presentation. Antigen specificity allows for the generation of responses that are tailored to specific pathogens or pathogen-infected cells. The ability to mount these tailored responses is maintained in the body by \"memory cells\". Should a pathogen infect the body more than once, these specific memory cells are used to quickly eliminate it.",
+        "title": "Immune_system",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 25,
+        "start": 0,
+        "end": 676,
+        "score": 0.8988836305254946
+      },
+      {
+        "id": "DOC-032:629",
+        "doc": "DOC-032",
+        "text": "situation was aggravated by other factors, such as over-fishing and long-term environmental changes that promoted the growth of the Mnemiopsis population. The later accidental introduction of Beroe helped to mitigate the problem, as Beroe preys on other ctenophores.",
+        "title": "Ctenophora",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 3,
+        "article": 11,
+        "start": 629,
+        "end": 895,
+        "score": 0.2632424522252057
+      }
+    ],
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"Short-term active memory is not discussed in these passages.\", \"id\": \"DOC-004\", \"quote\": \"The adaptive immune system evolved in early vertebrates and allows for a stronger immune response as well as immunological memory, where each pathogen is \\\"remembered\\\" by a signature antigen.\"}",
+    "duration_ms": 1179.9011
+  },
+  {
+    "id": "TEST-16",
+    "mode": "sin_documentos",
+    "question": "Who led a Mongol attack on the Song dynasty?",
+    "answerable": true,
+    "references": [
+      "Möngke Khan",
+      "Möngke Khan",
+      "Möngke Khan"
+    ],
+    "retrieved": null,
+    "score": 0.5,
+    "answer": "Kublai Khan",
+    "sources": [],
+    "raw": "{\"answer\": \"Kublai Khan\"}",
+    "duration_ms": 361.761
+  },
+  {
+    "id": "TEST-16",
+    "mode": "rag",
+    "question": "Who led a Mongol attack on the Song dynasty?",
+    "answerable": true,
+    "references": [
+      "Möngke Khan",
+      "Möngke Khan",
+      "Möngke Khan"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-036:0",
+        "doc": "DOC-036",
+        "text": "Möngke Khan commenced a military campaign against the Chinese Song dynasty in southern China. The Mongol force that invaded southern China was far greater than the force they sent to invade the Middle East in 1256. He died in 1259 without a successor. Kublai returned from fighting the Song in 1260 when he learned that his brother, Ariq Böke, was challenging his claim to the throne. Kublai convened a kurultai in Kaiping that elected him Great Khan. A rival kurultai in Mongolia proclaimed Ariq Böke Great Khan, beginning a civil war. Kublai depended on the cooperation of his Chinese subjects to ensure that his army received ample resources. He bolstered his popularity among his subjects by modeling his government on",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 6,
+        "article": 24,
+        "start": 0,
+        "end": 722,
+        "score": 0.8659344706270778
+      },
+      {
+        "id": "DOC-036:596",
+        "doc": "DOC-036",
+        "text": "to ensure that his army received ample resources. He bolstered his popularity among his subjects by modeling his government on the bureaucracy of traditional Chinese dynasties and adopting the Chinese era name of Zhongtong. Ariq Böke was hampered by inadequate supplies and surrendered in 1264. All of the three western khanates (Golden Horde, Chagatai Khanate and Ilkhanate) became functionally autonomous, although only the Ilkhans truly recognized Kublai as Great Khan. Civil strife had permanently divided the Mongol Empire.",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 6,
+        "article": 24,
+        "start": 596,
+        "end": 1124,
+        "score": 0.8289522553762054
+      },
+      {
+        "id": "DOC-023:0",
+        "doc": "DOC-023",
+        "text": "From the late 1340s onwards, people in the countryside suffered from frequent natural disasters such as droughts, floods and the resulting famines, and the government's lack of effective policy led to a loss of popular support. In 1351, the Red Turban Rebellion started and grew into a nationwide uprising. In 1354, when Toghtogha led a large army to crush the Red Turban rebels, Toghun Temür suddenly dismissed him for fear of betrayal. This resulted in Toghun Temür's restoration of power on the one hand and a rapid weakening of the central government on the other. He had no choice but to rely on local warlords' military power, and gradually lost his interest in politics and ceased to intervene in political",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 21,
+        "article": 24,
+        "start": 0,
+        "end": 713,
+        "score": 0.4926765644134679
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"Möngke Khan\",\n  \"id\": \"DOC-036\",\n  \"quote\": \"Möngke Khan commenced a military campaign against the Chinese Song dynasty in southern China.\"\n}",
+    "duration_ms": 1053.6478
+  },
+  {
+    "id": "TEST-17",
+    "mode": "sin_documentos",
+    "question": "Debates about civil disobedience include or exclude what major practice?",
+    "answerable": true,
+    "references": [
+      "violence",
+      "non-violent",
+      "appeal to constitutional defects",
+      "violence",
+      "civil disobedience"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 250.236
+  },
+  {
+    "id": "TEST-17",
+    "mode": "rag",
+    "question": "Debates about civil disobedience include or exclude what major practice?",
+    "answerable": true,
+    "references": [
+      "violence",
+      "non-violent",
+      "appeal to constitutional defects",
+      "violence",
+      "civil disobedience"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-037:0",
+        "doc": "DOC-037",
+        "text": "There have been debates as to whether civil disobedience must necessarily be non-violent. Black's Law Dictionary includes non-violence in its definition of civil disobedience. Christian Bay's encyclopedia article states that civil disobedience requires \"carefully chosen and legitimate means,\" but holds that they do not have to be non-violent. It has been argued that, while both civil disobedience and civil rebellion are justified by appeal to constitutional defects, rebellion is much more destructive; therefore, the defects justifying rebellion must be much more serious than those justifying disobedience, and if one cannot justify civil rebellion, then one cannot justify a civil disobedients' use of force and violence and refusal to submit to arrest. Civil disobedients' refraining from violence is also said to",
+        "title": "Civil_disobedience",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 9,
+        "article": 17,
+        "start": 0,
+        "end": 821,
+        "score": 0.9591254609154859
+      },
+      {
+        "id": "DOC-037:702",
+        "doc": "DOC-037",
+        "text": "use of force and violence and refusal to submit to arrest. Civil disobedients' refraining from violence is also said to help preserve society's tolerance of civil disobedience.",
+        "title": "Civil_disobedience",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 9,
+        "article": 17,
+        "start": 702,
+        "end": 878,
+        "score": 0.9573447271232506
+      },
+      {
+        "id": "DOC-034:654",
+        "doc": "DOC-034",
+        "text": "government administration was established within the first decade of Kublai's reign. This government adopted the traditional Chinese tripartite division of authority among civil, military, and censorial offices, including the Central Secretariat (Zhongshu Sheng) to manage civil affairs, the Privy Council (Chinese: 樞密院) to manage military affairs, and the Censorate to conduct internal surveillance and inspection. The actual functions of both central and local government institutions, however, showed a major overlap between the civil and military jurisdictions, due to the Mongol traditional reliance on military institutions and offices as the core of governance. Nevertheless, such a civilian bureaucracy, with the Central Secretariat as the top institution that was (directly or indirectly) responsible for most other governmental agencies (such as the traditional",
+        "title": "Yuan_dynasty",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 27,
+        "article": 24,
+        "start": 654,
+        "end": 1525,
+        "score": 0.20644143057436057
+      }
+    ],
+    "score": 0.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"use of force and violence\",\n  \"id\": \"DOC-037\",\n  \"quote\": \"It has been argued that, while both civil disobedience and civil rebellion are justified by appeal to constitutional defects, rebellion is much more destructive; therefore, the defects justifying rebellion must be much more serious than those justifying disobedience, and if one cannot justify civil rebellion, then one cannot justify a civil disobedients' use of force and violence and refusal to submit to arrest.\"\n}",
+    "duration_ms": 1777.7202
+  },
+  {
+    "id": "TEST-18",
+    "mode": "sin_documentos",
+    "question": "What sort of motion did Watt's steam engine continuously produce?",
+    "answerable": true,
+    "references": [
+      "rotary",
+      "rotary",
+      "rotary motion",
+      "continuous rotary motion"
+    ],
+    "retrieved": null,
+    "score": 1.0,
+    "answer": "Continuous rotary motion",
+    "sources": [],
+    "raw": "{\"answer\": \"Continuous rotary motion\"}",
+    "duration_ms": 377.6452
+  },
+  {
+    "id": "TEST-18",
+    "mode": "rag",
+    "question": "What sort of motion did Watt's steam engine continuously produce?",
+    "answerable": true,
+    "references": [
+      "rotary",
+      "rotary",
+      "rotary motion",
+      "continuous rotary motion"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-038:0",
+        "doc": "DOC-038",
+        "text": "In 1781 James Watt patented a steam engine that produced continuous rotary motion. Watt's ten-horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 6,
+        "start": 0,
+        "end": 705,
+        "score": 0.8587034624500105
+      },
+      {
+        "id": "DOC-001:621",
+        "doc": "DOC-001",
+        "text": "the added advantage of superior part-load performance, and comparable efficiency to turbines for smaller engines below one thousand horsepower. However, the thermal expansion gradient uniflow engines produce along the cylinder wall gives practical difficulties.[citation needed]. The Quasiturbine is a uniflow rotary steam engine where steam intakes in hot areas, while exhausting in cold areas.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 6,
+        "start": 621,
+        "end": 1016,
+        "score": 0.7407097035388543
+      },
+      {
+        "id": "DOC-001:0",
+        "doc": "DOC-001",
+        "text": "Uniflow engines attempt to remedy the difficulties arising from the usual counterflow cycle where, during each stroke, the port and the cylinder walls will be cooled by the passing exhaust steam, whilst the hotter incoming admission steam will waste some of its energy in restoring working temperature. The aim of the uniflow is to remedy this defect and improve efficiency by providing an additional port uncovered by the piston at the end of each stroke making the steam flow only in one direction. By this means, the simple-expansion uniflow engine gives efficiency equivalent to that of classic compound systems with the added advantage of superior part-load performance, and comparable efficiency to turbines for smaller engines below one thousand horsepower. However,",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 6,
+        "start": 0,
+        "end": 773,
+        "score": 0.6484039540442751
+      }
+    ],
+    "score": 1.0,
+    "answer": "continuous rotary motion",
+    "sources": [
+      {
+        "id": "DOC-038:0",
+        "doc": "DOC-038",
+        "text": "In 1781 James Watt patented a steam engine that produced continuous rotary motion. Watt's ten-horsepower engines enabled a wide range of manufacturing machinery to be powered. The engines could be sited anywhere that water and coal or wood fuel could be obtained. By 1883, engines that could provide 10,000 hp had become feasible. The stationary steam engine was a key component of the Industrial Revolution, allowing factories to locate where water power was unavailable. The atmospheric engines of Newcomen and Watt were large compared to the amount of power they produced, but high pressure steam engines were light enough to be applied to vehicles such as traction engines and the railway locomotives.",
+        "title": "Steam_engine",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 7,
+        "article": 6,
+        "start": 0,
+        "end": 705,
+        "score": 0.8587034624500105,
+        "quote": "James Watt patented a steam engine that produced continuous rotary motion."
+      }
+    ],
+    "raw": "{\n  \"answer\": \"continuous rotary motion\",\n  \"id\": \"DOC-038:0\",\n  \"quote\": \"James Watt patented a steam engine that produced continuous rotary motion.\"\n}",
+    "duration_ms": 935.4624
+  },
+  {
+    "id": "TEST-19",
+    "mode": "sin_documentos",
+    "question": "What does the Fogg Museum of Art cover?",
+    "answerable": true,
+    "references": [
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present"
+    ],
+    "retrieved": null,
+    "score": 0.0,
+    "answer": "{}",
+    "sources": [],
+    "raw": "{\"answer\": \"{}\"}",
+    "duration_ms": 331.9451
+  },
+  {
+    "id": "TEST-19",
+    "mode": "rag",
+    "question": "What does the Fogg Museum of Art cover?",
+    "answerable": true,
+    "references": [
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present",
+      "Western art from the Middle Ages to the present"
+    ],
+    "retrieved": [
+      {
+        "id": "DOC-039:0",
+        "doc": "DOC-039",
+        "text": "Harvard operates several arts, cultural, and scientific museums. The Harvard Art Museums comprises three museums. The Arthur M. Sackler Museum includes collections of ancient, Asian, Islamic and later Indian art, the Busch-Reisinger Museum, formerly the Germanic Museum, covers central and northern European art, and the Fogg Museum of Art, covers Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art. The Harvard Museum of Natural History includes the Harvard Mineralogical Museum, Harvard University Herbaria featuring the Blaschka Glass Flowers exhibit, and the Museum of Comparative Zoology. Other museums include the Carpenter Center for the Visual Arts, designed by Le Corbusier, housing the film archive, the Peabody Museum of Archaeology and Ethnology,",
+        "title": "Harvard_University",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 21,
+        "article": 20,
+        "start": 0,
+        "end": 846,
+        "score": 0.9837244837448618
+      },
+      {
+        "id": "DOC-039:718",
+        "doc": "DOC-039",
+        "text": "Center for the Visual Arts, designed by Le Corbusier, housing the film archive, the Peabody Museum of Archaeology and Ethnology, specializing in the cultural history and civilizations of the Western Hemisphere, and the Semitic Museum featuring artifacts from excavations in the Middle East.",
+        "title": "Harvard_University",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 21,
+        "article": 20,
+        "start": 718,
+        "end": 1008,
+        "score": 0.9658416401629647
+      },
+      {
+        "id": "DOC-030:0",
+        "doc": "DOC-030",
+        "text": "One computer model of future climate change caused by greenhouse gas emissions shows that the Amazon rainforest could become unsustainable under conditions of severely reduced rainfall and increased temperatures, leading to an almost complete loss of rainforest cover in the basin by 2100. However, simulations of Amazon basin climate change across many different models are not consistent in their estimation of any rainfall response, ranging from weak increases to strong decreases. The result indicates that the rainforest could be threatened though the 21st century by climate change in addition to deforestation.",
+        "title": "Amazon_rainforest",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 15,
+        "article": 10,
+        "start": 0,
+        "end": 617,
+        "score": 0.16534640038294635
+      }
+    ],
+    "score": 0.5384615384615384,
+    "answer": "Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art.",
+    "sources": [
+      {
+        "id": "DOC-039:0",
+        "doc": "DOC-039",
+        "text": "Harvard operates several arts, cultural, and scientific museums. The Harvard Art Museums comprises three museums. The Arthur M. Sackler Museum includes collections of ancient, Asian, Islamic and later Indian art, the Busch-Reisinger Museum, formerly the Germanic Museum, covers central and northern European art, and the Fogg Museum of Art, covers Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art. The Harvard Museum of Natural History includes the Harvard Mineralogical Museum, Harvard University Herbaria featuring the Blaschka Glass Flowers exhibit, and the Museum of Comparative Zoology. Other museums include the Carpenter Center for the Visual Arts, designed by Le Corbusier, housing the film archive, the Peabody Museum of Archaeology and Ethnology,",
+        "title": "Harvard_University",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 21,
+        "article": 20,
+        "start": 0,
+        "end": 846,
+        "score": 0.9837244837448618,
+        "quote": "the Fogg Museum of Art, covers Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art."
+      }
+    ],
+    "raw": "{\n  \"answer\": \"Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art.\",\n  \"id\": \"DOC-039:0\",\n  \"quote\": \"the Fogg Museum of Art, covers Western art from the Middle Ages to the present emphasizing Italian early Renaissance, British pre-Raphaelite, and 19th-century French art.\"\n}",
+    "duration_ms": 1702.6449
+  },
+  {
+    "id": "TEST-20",
+    "mode": "sin_documentos",
+    "question": "Until 1987, what stance did the Muslim Brotherhood in Iraq take towards Israel?",
+    "answerable": false,
+    "references": [],
+    "retrieved": null,
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\"answer\": \"\"}",
+    "duration_ms": 284.9007
+  },
+  {
+    "id": "TEST-20",
+    "mode": "rag",
+    "question": "Until 1987, what stance did the Muslim Brotherhood in Iraq take towards Israel?",
+    "answerable": false,
+    "references": [],
+    "retrieved": [
+      {
+        "id": "DOC-040:0",
+        "doc": "DOC-040",
+        "text": "For some decades prior to the First Palestine Intifada in 1987, the Muslim Brotherhood in Palestine took a \"quiescent\" stance towards Israel, focusing on preaching, education and social services, and benefiting from Israel's \"indulgence\" to build up a network of mosques and charitable organizations. As the First Intifada gathered momentum and Palestinian shopkeepers closed their shops in support of the uprising, the Brotherhood announced the formation of HAMAS (\"zeal\"), devoted to Jihad against Israel. Rather than being more moderate than the PLO, the 1988 Hamas charter took a more uncompromising stand, calling for the destruction of Israel and the establishment of an Islamic state in Palestine. It was soon competing with and then overtaking the PLO for control of the",
+        "title": "Islamism",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 25,
+        "article": 30,
+        "start": 0,
+        "end": 778,
+        "score": 0.9577242733039668
+      },
+      {
+        "id": "DOC-040:671",
+        "doc": "DOC-040",
+        "text": "of an Islamic state in Palestine. It was soon competing with and then overtaking the PLO for control of the intifada. The Brotherhood's base of devout middle class found common cause with the impoverished youth of the intifada in their cultural conservatism and antipathy for activities of the secular middle class such as drinking alcohol and going about without hijab.",
+        "title": "Islamism",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 25,
+        "article": 30,
+        "start": 671,
+        "end": 1041,
+        "score": 0.8889477495265583
+      },
+      {
+        "id": "DOC-002:0",
+        "doc": "DOC-002",
+        "text": "The crisis had a major impact on international relations and created a rift within NATO. Some European nations and Japan sought to disassociate themselves from United States foreign policy in the Middle East to avoid being targeted by the boycott. Arab oil producers linked any future policy changes to peace between the belligerents. To address this, the Nixon Administration began multilateral negotiations with the combatants. They arranged for Israel to pull back from the Sinai Peninsula and the Golan Heights. By January 18, 1974, US Secretary of State Henry Kissinger had negotiated an Israeli troop withdrawal from parts of the Sinai Peninsula. The promise of a negotiated settlement between Israel and Syria was enough to convince Arab oil producers to",
+        "title": "1973_oil_crisis",
+        "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+        "paragraph": 1,
+        "article": 8,
+        "start": 0,
+        "end": 761,
+        "score": 0.31624394589010263
+      }
+    ],
+    "score": 1.0,
+    "answer": "NO HAY EVIDENCIA SUFICIENTE",
+    "sources": [],
+    "raw": "{\n  \"answer\": \"Until 1987, the Muslim Brotherhood in Iraq took a \\\"quiescent\\\" stance towards Israel, focusing on preaching, education and social services.\",\n  \"id\": \"DOC-040\",\n  \"quote\": \"For some decades prior to the First Palestine Intifada in 1987, the Muslim Brotherhood in Palestine took a \\\"quiescent\\\" stance towards Israel, focusing on preaching, education and social services, and benefiting from Israel's \\\"indulgence\\\" to build up a network of mosques and charitable organizations.\"\n}",
+    "duration_ms": 1984.8404
+  }
+]

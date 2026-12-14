@@ -1,0 +1,45 @@
+% !TeX program = xelatex
+\documentclass[12pt,letterpaper]{article}
+\usepackage[spanish]{babel}
+\usepackage[margin=2cm,includeheadfoot,headheight=16pt]{geometry}
+\usepackage{xcolor,fontspec,graphicx,fancyhdr,eso-pic,longtable,array,xurl,hyperref}
+\setmainfont{Roboto-Regular.ttf}[BoldFont=Roboto-Bold.ttf,ItalicFont=Roboto-Italic.ttf]
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{3em}
+\pagestyle{fancy}\fancyhf{}\rhead{Ingeniería Civil en Informática}
+\lfoot{\small Electivo Profesional: Deep Learning}\cfoot{\thepage}\rfoot{\small Universidad de Los Lagos}
+\renewcommand{\headrulewidth}{0.5pt}\renewcommand{\footrulewidth}{0.5pt}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+\AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{portada.png}}}
+\centering\color{white}\vspace*{4.5cm}
+{\LARGE\bfseries ENTREGA FINAL\\ EVALUACIÓN EXPERIMENTAL DE LLMS EN OLLAMA\par}
+\medskip{\large\itshape Recuperación de evidencia y generación de respuestas sobre un corpus personalizado\par}
+\vspace{1.6cm}Departamento de Ciencias de la Ingeniería\\Ingeniería Civil en Informática\\Electivo Profesional: Deep Learning\par
+\vspace{1.4cm}Ricardo Angulo\\Gerardo Cerón\\Tomás Teihuel\\Docente: Joel Torres Carrasco\par
+\vspace{2cm}13 de diciembre de 2026
+\end{titlepage}
+\section*{Objetivo y diseño experimental}
+Evaluamos si Gemma 3 4B, seleccionado en el avance inicial, mejora sus respuestas cuando recibe fragmentos recuperados de un corpus documental. Las 40 preguntas en inglés provienen de SQuAD 2.0. Se separaron 20 para desarrollo y 20 para prueba, con 16 respondibles y cuatro sin respuesta en cada grupo. Se conservaron los textos originales para que las citas se puedan verificar literalmente.
+\section*{Arquitectura}
+La API recibe una pregunta y transforma su texto con el mismo vectorizador TF-IDF de unigramas y bigramas utilizado para los documentos. Una proyección SVD de 32 dimensiones y la normalización de los vectores permiten ordenar por similitud coseno. Los fragmentos abarcan hasta 120 palabras, con un solapamiento de 20. El índice almacena el documento, párrafo y posiciones inicial y final, además de una huella SHA-256 del corpus.
+\par Ollama ejecuta \nolinkurl{gemma3:4b-it-q4_K_M} con temperatura cero y semilla 42. En modo RAG, el modelo recibe los fragmentos y debe devolver una cita textual y su identificador. La aplicación verifica ambos antes de mostrar la respuesta. Si falta respaldo literal, devuelve «NO HAY EVIDENCIA SUFICIENTE».
+\section*{Selección en desarrollo}
+La relevancia requiere que el fragmento pertenezca al documento de referencia y contenga una respuesta anotada. Promediamos precisión y recuperación por pregunta respondible.
+\begin{center}\begin{tabular}{lrr}\hline Fragmentos & Precisión & Recuperación\\\hline
+1 & 100,0\% & 93,75\%\\
+3 & 37,5\% & 100,0\%\\\hline\end{tabular}\end{center}
+Seleccionamos tres fragmentos antes de evaluar la prueba reservada. La cobertura completa en desarrollo tiene un costo: entran más fragmentos irrelevantes en el contexto del generador.
+\clearpage
+\section*{Resultados en la prueba reservada}
+Se ejecutaron las mismas 20 preguntas en ambas condiciones. El F1 mide la coincidencia de palabras con la mejor referencia en las 16 preguntas respondibles. En las otras cuatro se contabiliza la abstención explícita.
+\begin{center}\begin{tabular}{lrr}\hline Condición & F1 medio & Abstenciones correctas\\\hline
+Sin documentos & 10,63\% & 3 de 4\\
+Con RAG & 26,73\% & 4 de 4\\\hline\end{tabular}\end{center}
+El F1 aumentó 16,10 puntos porcentuales. Por ejemplo, ante la pregunta sobre el polvo del Sahara que cae cada año en la cuenca amazónica, el sistema recuperó evidencia y respondió «27.7 million tons», coincidiendo con la referencia.
+\par El F1 absoluto sigue siendo bajo. El filtro verifica que la cita exista, pero una cita auténtica puede respaldar otra afirmación. El F1 también penaliza respuestas extensas que incluyen la respuesta esperada. Con cuatro casos sin respuesta, un solo caso modifica la tasa de abstención en 25 puntos.
+\section*{Reproducción}
+Desde la raíz del repositorio, ejecutar \nolinkurl{python final/evaluate.py} con Ollama activo. El archivo \nolinkurl{final/test.json} registra las preguntas, referencias, respuestas, fragmentos y tiempos de cada condición. El cuaderno \nolinkurl{Entrega_Final_Ollama.ipynb} presenta las métricas en español. El servicio ofrece las rutas \nolinkurl{/estado} y \nolinkurl{/consulta}. El archivo \nolinkurl{final/compose.yaml} define el despliegue local.
+\par\medskip\href{https://github.com/TomasTeihuel/avance-1-ollama}{Repositorio del proyecto}\quad
+\href{https://rajpurkar.github.io/SQuAD-explorer/}{Fuente del corpus: SQuAD 2.0}
+\end{document}
