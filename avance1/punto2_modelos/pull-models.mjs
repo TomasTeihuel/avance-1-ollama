@@ -1,7 +1,7 @@
 import { spawn } from 'node:child_process';
-import { readJson } from './lib.mjs';
+import { readJson } from '../../scripts/lib.mjs';
 
-const models = readJson('config/models.json');
+const models = readJson('avance1/punto2_modelos/models.json');
 const ollamaPath = process.env.OLLAMA_EXE || 'C:\\Users\\stern\\AppData\\Local\\Programs\\Ollama\\ollama.exe';
 
 for (const model of models) {

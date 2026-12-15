@@ -1,12 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, readJson, sha256, writeCsv, writeJson, writeText } from './lib.mjs';
+import { ROOT, readJson, sha256, writeCsv, writeJson, writeText } from '../../scripts/lib.mjs';
 
-const config = readJson('config/experiment.json');
+const config = readJson('avance1/punto2_modelos/experiment.json');
 const rawPath = path.join(ROOT, 'data/raw/dev-v2.0.json');
 
 if (!fs.existsSync(rawPath)) {
-  throw new Error('Falta data/raw/dev-v2.0.json. Descargue la fuente oficial indicada en config/experiment.json.');
+  throw new Error('Falta data/raw/dev-v2.0.json. Descargue la fuente oficial indicada en avance1/punto2_modelos/experiment.json.');
 }
 
 const rawBytes = fs.readFileSync(rawPath);

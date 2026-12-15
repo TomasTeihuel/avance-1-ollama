@@ -2,12 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   ROOT, mean, median, normalize, readJson, round, writeCsv, writeJson, writeText
-} from './lib.mjs';
+} from '../../scripts/lib.mjs';
 
-const config = readJson('config/experiment.json');
-const models = readJson('config/models.json');
-const rawPath = path.join(ROOT, 'results/raw.ndjson');
-if (!fs.existsSync(rawPath)) throw new Error('No existe results/raw.ndjson. Ejecute npm run experiment.');
+const config = readJson('avance1/punto2_modelos/experiment.json');
+const models = readJson('avance1/punto2_modelos/models.json');
+const rawPath = path.join(ROOT, 'avance1/punto3_experimento/raw.ndjson');
+if (!fs.existsSync(rawPath)) throw new Error('No existe avance1/punto3_experimento/raw.ndjson. Ejecute npm run experiment.');
 
 const allRows = fs.readFileSync(rawPath, 'utf8').split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line));
 const expected = models.length * 20 * config.generation.repetitions;
@@ -171,7 +171,7 @@ function barChart(title, metrics, filename) {
     });
   });
   svg += '</svg>';
-  writeText(`results/charts/${filename}`, svg);
+  writeText(`avance1/punto4_analisis/charts/${filename}`, svg);
 }
 
 barChart('Calidad y conducta documental', [
@@ -186,11 +186,11 @@ barChart('Eficiencia medida', [
   { label: 'Velocidad mediana', value: (r) => r.median_tokens_per_second, format: (v) => `${v.toFixed(1)} tok/s` }
 ], 'efficiency.svg');
 
-writeCsv('results/metrics.csv', rows);
-writeCsv('results/summary.csv', summary);
-writeCsv('results/decision_matrix.csv', decision);
-writeText('results/cases.md', casesMd);
-writeJson('results/analysis.json', {
+writeCsv('avance1/punto4_analisis/metrics.csv', rows);
+writeCsv('avance1/punto4_analisis/summary.csv', summary);
+writeCsv('avance1/punto5_seleccion/decision_matrix.csv', decision);
+writeText('avance1/punto4_analisis/cases.md', casesMd);
+writeJson('avance1/punto4_analisis/analysis.json', {
   analyzed_at: new Date().toISOString(),
   expected_runs: expected,
   successful_runs: rows.length,

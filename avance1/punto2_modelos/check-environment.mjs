@@ -1,8 +1,8 @@
 import os from 'node:os';
-import { execFileAsync, queryGpu, readJson, writeJson } from './lib.mjs';
+import { execFileAsync, queryGpu, readJson, writeJson } from '../../scripts/lib.mjs';
 
-const config = readJson('config/experiment.json');
-const models = readJson('config/models.json');
+const config = readJson('avance1/punto2_modelos/experiment.json');
+const models = readJson('avance1/punto2_modelos/models.json');
 
 async function command(file, args = []) {
   try {
@@ -45,6 +45,6 @@ const report = {
   required_models: models.map((m) => ({ tag: m.tag, installed: installedText.includes(m.tag.split(':')[0]) && installedText.includes(m.tag.split(':')[1]) }))
 };
 
-writeJson('results/environment.json', report);
+writeJson('avance1/punto2_modelos/environment.json', report);
 console.log(JSON.stringify(report, null, 2));
 if (!version.ok || !api.ok || report.required_models.some((m) => !m.installed)) process.exitCode = 2;

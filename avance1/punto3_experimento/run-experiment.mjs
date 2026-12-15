@@ -4,15 +4,15 @@ import { performance } from 'node:perf_hooks';
 import {
   ROOT, documentSupport, exactMatch, nsToMs, normalize, readJson, round,
   startGpuMonitor, tokenF1, writeJson
-} from './lib.mjs';
+} from '../../scripts/lib.mjs';
 
-const config = readJson('config/experiment.json');
-const models = readJson('config/models.json');
+const config = readJson('avance1/punto2_modelos/experiment.json');
+const models = readJson('avance1/punto2_modelos/models.json');
 const contexts = readJson('data/processed/contexts.json');
 const questions = readJson('data/processed/questions.json').filter((q) => q.split === 'development');
 const contextById = new Map(contexts.map((d) => [d.document_id, d]));
-const rawPath = path.join(ROOT, 'results/raw.ndjson');
-const statusPath = path.join(ROOT, 'results/experiment-status.json');
+const rawPath = path.join(ROOT, 'avance1/punto3_experimento/raw.ndjson');
+const statusPath = path.join(ROOT, 'avance1/punto3_experimento/experiment-status.json');
 fs.mkdirSync(path.dirname(rawPath), { recursive: true });
 
 const existing = new Map();
@@ -130,14 +130,14 @@ for (const model of models) {
       fs.appendFileSync(rawPath, `${JSON.stringify(row)}\n`, 'utf8');
       existing.set(key, row);
       if (!row.error) completed += 1;
-      writeJson('results/experiment-status.json', { expected, completed, last: { model: model.tag, question_id: question.question_id, repetition }, updated_at: new Date().toISOString() });
+      writeJson('avance1/punto3_experimento/experiment-status.json', { expected, completed, last: { model: model.tag, question_id: question.question_id, repetition }, updated_at: new Date().toISOString() });
       console.log(`[${completed}/${expected}] ${model.tag} ${question.question_id} r${repetition} F1=${row.token_f1} ${row.error ? `ERROR=${row.error}` : ''}`);
     }
   }
 }
 
 const rows = [...existing.values()];
-writeJson('results/experiment-status.json', {
+writeJson('avance1/punto3_experimento/experiment-status.json', {
   expected,
   completed: rows.filter((row) => !row.error).length,
   errors: rows.filter((row) => row.error).length,

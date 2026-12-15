@@ -6,11 +6,8 @@ Proyecto reproducible para comparar tres modelos locales de familias distintas s
 
 El [notebook Jupyter del avance](Avance_1_Ollama.ipynb) muestra el análisis ejecutado, un caso con evidencia y una consulta opcional a Ollama.
 
-- `config/`: modelos, licencias y parametros experimentales.
-- `data/raw/`: fuente original SQuAD 2.0.
-- `data/processed/`: 40 contextos y 40 preguntas separados, con trazabilidad.
-- `scripts/`: preparación, ejecución, análisis e informe.
-- `results/`: respuestas, métricas, gráficos y matriz de decisión.
+- [Avance 1 organizado por los cinco criterios de la rúbrica](avance1/README.md).
+- [Corpus compartido por el avance y la entrega final](data/processed/README.md).
 - `report/`: informe del avance en HTML y Markdown.
 - `informes/`: [Informe del avance 1](informes/Informe_Avance_1_Ollama.pdf) e [informe final](informes/Informe_Final_Ollama.pdf).
 
@@ -24,7 +21,7 @@ npm run analyze
 npm run report
 ```
 
-El experimento ejecuta 3 modelos x 20 preguntas de desarrollo x 2 repeticiones = 120 respuestas. Es reanudable: si se interrumpe, conserva las respuestas validas ya obtenidas en `results/raw.ndjson`.
+El experimento ejecuta 3 modelos x 20 preguntas de desarrollo x 2 repeticiones = 120 respuestas. Es reanudable: si se interrumpe, conserva las respuestas validas ya obtenidas en `avance1/punto3_experimento/raw.ndjson`.
 
 ## Modelos
 
