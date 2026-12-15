@@ -11,7 +11,8 @@ El [notebook Jupyter del avance](Avance_1_Ollama.ipynb) muestra el análisis eje
 - `data/processed/`: 40 contextos y 40 preguntas separados, con trazabilidad.
 - `scripts/`: preparación, ejecución, análisis e informe.
 - `results/`: respuestas, métricas, gráficos y matriz de decisión.
-- `report/`: informe final en HTML, Markdown y PDF [Informe del avance](report/Informe_Avance_1_Ollama.pdf).
+- `report/`: informe del avance en HTML y Markdown.
+- `informes/`: [Informe del avance 1](informes/Informe_Avance_1_Ollama.pdf) e [informe final](informes/Informe_Final_Ollama.pdf).
 
 ## Reproducción
 

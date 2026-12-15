@@ -34,4 +34,4 @@ with tempfile.TemporaryDirectory(dir=report) as tmp:
         return f'<span data-folio="{index}">{pages["sec-" + index]}</span>'
     html.write_text(re.sub(r'<span data-folio="(\d+)">\d*</span>', folio, source), encoding="utf-8")
     assert render() == pages, "La paginación cambió al completar el índice."
-    draft.replace(report / "Informe_Avance_1_Ollama.pdf")
+    draft.replace(root / "informes" / "Informe_Avance_1_Ollama.pdf")
