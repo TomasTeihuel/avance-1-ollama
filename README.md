@@ -1,4 +1,4 @@
-# Avance 1 - Evaluación de LLMs con Ollama
+# Entrega Final - Evaluación de LLMs con Ollama
 
 Proyecto reproducible para comparar tres modelos locales de familias distintas sobre un corpus personalizado derivado de SQuAD 2.0.
 
