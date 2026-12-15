@@ -19,6 +19,10 @@ docker compose -f final/compose.yaml up --build
 
 Ollama debe ser accesible desde el contenedor mediante host.docker.internal. La API se publica en la interfaz local.
 
+## Arquitectura
+
+![Preparación del índice y recorrido de una consulta desde FastAPI hasta la verificación de la cita](latex/diagrama.png)
+
 ## Evaluación
 
 El índice representa fragmentos de hasta 120 palabras, con 20 de solapamiento. TF-IDF y una proyección SVD de 32 dimensiones producen vectores normalizados. El producto escalar ordena los fragmentos por similitud coseno. La proyección se ajusta sobre los documentos del corpus, sin usar preguntas ni respuestas.

@@ -24,6 +24,10 @@ Evaluamos si Gemma 3 4B, seleccionado en el avance inicial, mejora sus respuesta
 \section*{Arquitectura}
 La API recibe una pregunta y transforma su texto con el mismo vectorizador TF-IDF de unigramas y bigramas utilizado para los documentos. Una proyección SVD de 32 dimensiones y la normalización de los vectores permiten ordenar por similitud coseno. Los fragmentos abarcan hasta 120 palabras, con un solapamiento de 20. El índice almacena el documento, párrafo y posiciones inicial y final, además de una huella SHA-256 del corpus.
 \par Ollama ejecuta \nolinkurl{gemma3:4b-it-q4_K_M} con temperatura cero y semilla 42. En modo RAG, el modelo recibe los fragmentos y debe devolver una cita textual y su identificador. La aplicación verifica ambos antes de mostrar la respuesta. Si falta respaldo literal, devuelve «NO HAY EVIDENCIA SUFICIENTE».
+\begin{center}
+\includegraphics[width=\linewidth]{diagrama.png}\\
+{\small Figura 1. Preparación del índice y recorrido de una consulta documental.}
+\end{center}
 \section*{Selección en desarrollo}
 La relevancia requiere que el fragmento pertenezca al documento de referencia y contenga una respuesta anotada. Promediamos precisión y recuperación por pregunta respondible.
 \begin{center}\begin{tabular}{lrr}\hline Fragmentos & Precisión & Recuperación\\\hline
