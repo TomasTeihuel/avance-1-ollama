@@ -1,8 +1,9 @@
+name: final
 services:
   api:
     build:
-      context: ..
-      dockerfile: final/Dockerfile
+      context: ../..
+      dockerfile: final/punto5_docker/Dockerfile
     environment:
       OLLAMA_URL: http://host.docker.internal:11434
     extra_hosts:

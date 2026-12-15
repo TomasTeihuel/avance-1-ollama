@@ -9,6 +9,7 @@
 \pagestyle{fancy}\fancyhf{}\rhead{Ingeniería Civil en Informática}
 \lfoot{\small Electivo Profesional: Deep Learning}\cfoot{\thepage}\rfoot{\small Universidad de Los Lagos}
 \renewcommand{\headrulewidth}{0.5pt}\renewcommand{\footrulewidth}{0.5pt}
+\graphicspath{{../punto1_arquitectura/}{./}}
 \begin{document}
 \begin{titlepage}\thispagestyle{empty}
 \AddToShipoutPictureBG*{\AtPageLowerLeft{\includegraphics[width=\paperwidth,height=\paperheight]{portada.png}}}
@@ -43,7 +44,7 @@ Con RAG & 26,73\% & 4 de 4\\\hline\end{tabular}\end{center}
 El F1 aumentó 16,10 puntos porcentuales. Por ejemplo, ante la pregunta sobre el polvo del Sahara que cae cada año en la cuenca amazónica, el sistema recuperó evidencia y respondió «27.7 million tons», coincidiendo con la referencia.
 \par El F1 absoluto sigue siendo bajo. El filtro verifica que la cita exista, pero una cita auténtica puede respaldar otra afirmación. El F1 también penaliza respuestas extensas que incluyen la respuesta esperada. Con cuatro casos sin respuesta, un solo caso modifica la tasa de abstención en 25 puntos.
 \section*{Reproducción}
-Desde la raíz del repositorio, ejecutar \nolinkurl{python final/evaluate.py} con Ollama activo. El archivo \nolinkurl{final/test.json} registra las preguntas, referencias, respuestas, fragmentos y tiempos de cada condición. El cuaderno \nolinkurl{Entrega_Final_Ollama.ipynb} presenta las métricas en español. El servicio ofrece las rutas \nolinkurl{/estado} y \nolinkurl{/consulta}. El archivo \nolinkurl{final/compose.yaml} define el despliegue local.
+Desde la raíz del repositorio, ejecutar \nolinkurl{python -m final.punto3_evaluacion.evaluate} con Ollama activo. El archivo \nolinkurl{final/punto3_evaluacion/test.json} registra las preguntas, referencias, respuestas, fragmentos y tiempos de cada condición. El cuaderno \nolinkurl{Entrega_Final_Ollama.ipynb} presenta las métricas en español. El servicio ofrece las rutas \nolinkurl{/estado} y \nolinkurl{/consulta}. El archivo \nolinkurl{final/punto5_docker/compose.yaml} define el despliegue local.
 \par\medskip\href{https://github.com/TomasTeihuel/avance-1-ollama}{Repositorio del proyecto}\quad
 \href{https://rajpurkar.github.io/SQuAD-explorer/}{Fuente del corpus: SQuAD 2.0}
 \end{document}

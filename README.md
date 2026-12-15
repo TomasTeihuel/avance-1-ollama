@@ -33,3 +33,7 @@ El experimento ejecuta 3 modelos x 20 preguntas de desarrollo x 2 repeticiones =
 - `gemma3:4b-it-q4_K_M`
 
 Todos se ejecutan con temperatura 0, semilla 42, `num_ctx=4096` y cuantización Q4_K_M.
+
+## Entrega final
+
+[Carpetas organizadas por criterio de la rúbrica](final/README.md).
